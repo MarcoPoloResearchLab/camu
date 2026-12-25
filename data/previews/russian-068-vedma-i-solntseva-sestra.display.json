@@ -1,0 +1,333 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "vedma-i-solntseva-sestra",
+  "storyPath": "russian/068-vedma-i-solntseva-sestra.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-068-vedma-i-solntseva-sestra.txt",
+    "sha256": "228eb5700e18e35e2d7354097c7b4a54498daa616ca18033d2641b789ffa03f6"
+  },
+  "readerAuthority": {
+    "story_id": "vedma-i-solntseva-sestra",
+    "package_id": "reader-preservation-c60e5d34aaccc2648273413d272b7d21",
+    "version_id": "reader-version-35c105f085d1619ee8dfbfd58df699cc",
+    "language": "ru",
+    "text_id": "display-text-0fabf2d39667b736c05dcbda258b6e56"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-paragraph-1",
+      "start": 0,
+      "end": 93
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "В",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "некотором",
+      "start": 2,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "царстве",
+      "start": 12,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-6",
+      "order": 6,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-7",
+      "order": 7,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-8",
+      "order": 8,
+      "kind": "word",
+      "value": "в",
+      "start": 21,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "далёком",
+      "start": 23,
+      "end": 30
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 30,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "государстве",
+      "start": 31,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "жили",
+      "start": 43,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "царь",
+      "start": 48,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 52,
+      "end": 53
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "с",
+      "start": 53,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 54,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "царицей",
+      "start": 55,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-21",
+      "order": 21,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 62,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "и",
+      "start": 64,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "был",
+      "start": 66,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "у",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "них",
+      "start": 72,
+      "end": 75
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 75,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "сын",
+      "start": 76,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 79,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "Иван",
+      "start": 80,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-34",
+      "order": 34,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "царевич",
+      "start": 85,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-0fabf2d39667b736c05dcbda258b6e56-token-36",
+      "order": 36,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 92,
+      "end": 93
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-0fabf2d39667b736c05dcbda258b6e56-paragraph-1",
+      "start": 0,
+      "end": 93,
+      "lines": [
+        "В некотором царстве, в далёком государстве жили царь с царицей, и был у них сын Иван-царевич."
+      ],
+      "text": "В некотором царстве, в далёком государстве жили царь с царицей, и был у них сын Иван-царевич."
+    }
+  ],
+  "plainText": "В некотором царстве, в далёком государстве жили царь с царицей, и был у них сын Иван-царевич.",
+  "plainTextSha256": "228eb5700e18e35e2d7354097c7b4a54498daa616ca18033d2641b789ffa03f6",
+  "wordCount": 17,
+  "characterCount": 93,
+  "sha256": "da92f5349eb3ace3f336f8c714949c81b361f7785b0912d858bd1f593ea58180"
+}

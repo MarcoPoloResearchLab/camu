@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="description" content="Влезте в профила си, за да се абонирате или да потвърдите плащане. Плащането се обработва от Paddle.">
+  <title>Абонамент за Kamu Tales Pro</title>
+  <link rel="canonical" href="https://kamutales.com/checkout/bg/">
+
+  <meta property="og:site_name" content="Приказки от Каму">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Абонамент за Kamu Tales Pro">
+  <meta property="og:description" content="Влезте в профила си, за да се абонирате или да потвърдите плащане. Плащането се обработва от Paddle.">
+  <meta property="og:url" content="https://kamutales.com/checkout/bg/">
+  <meta property="og:locale" content="bg_BG">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Абонамент за Kamu Tales Pro">
+  <meta name="twitter:description" content="Влезте в профила си, за да се абонирате или да потвърдите плащане. Плащането се обработва от Paddle.">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <meta name="referrer" content="no-referrer">
+  
+  <script type="module" src="../../code/c131ac7dbfc31331/checkout.js"></script>
+  
+  <script type="module" src="/code/c131ac7dbfc31331/account-controls.js"></script>
+  <script type="module" src="/code/c131ac7dbfc31331/account-data-browser.js"></script>
+  <link rel="stylesheet" href="../../code/c131ac7dbfc31331/styles.css">
+  
+  <script data-account-identity type="application/json">{"stylesheet":"https://cdn.jsdelivr.net/gh/MarcoPoloResearchLab/mpr-ui@latest/mpr-ui.css","scripts":["https://accounts.google.com/gsi/client","https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js","https://cdn.jsdelivr.net/gh/MarcoPoloResearchLab/mpr-ui@latest/mpr-ui-config.js"],"bundle":"https://cdn.jsdelivr.net/gh/MarcoPoloResearchLab/mpr-ui@latest/mpr-ui.js"}</script>
+  <script id="mpr-ui-bundle" type="application/json" data-mpr-ui-bundle-src="https://cdn.jsdelivr.net/gh/MarcoPoloResearchLab/mpr-ui@latest/mpr-ui.js"></script>
+</head>
+<body class="account-page">
+<a class="skip-link" href="#main-content">Към основното съдържание</a>
+<header class="legal-hero"><nav class="shell legal-nav" aria-label="Навигация на страницата за плащане"><div class="legal-nav-links"><a href="/bg/">Приказки</a></div></nav></header>
+<main id="main-content" class="shell account-card" data-checkout-root data-kamu-api-origin="https://kamu-api.kamutales.com" data-tauth-tenant="kamu">
+  <h1>Абонамент за Kamu Tales Pro</h1>
+  <p>Влезте в профила си, за да се абонирате или да потвърдите плащане. Плащането се обработва от Paddle.</p>
+  <section class="settings-account">
+        <button type="button" class="account-button" data-account-open>Вход</button>
+        <div data-account-area hidden inert>
+        <div class="account-auth-controls" data-auth-controls data-settings-item="session">
+        <span class="settings-sign-in-label settings-eyebrow">Вход с</span>
+        <mpr-header id="kamu-auth" locale="bg" class="account-auth-header" data-config-url="../../config-ui.yaml" data-kamu-api-origin="https://kamu-api.kamutales.com" brand-label="Kamu" theme-config='{"initialMode":"light"}'>
+          <span slot="brand"></span>
+          <div class="settings-identity" slot="aux">
+            <span class="settings-profile" data-settings-profile hidden><span data-settings-profile-name></span><span data-settings-profile-email></span></span>
+            <mpr-user class="subscription-user-menu" display-mode="avatar" auth-target="#kamu-auth" data-config-url="../../config-ui.yaml" logout-url="#signed-out" logout-label="Изход"></mpr-user>
+          </div>
+        </mpr-header>
+        </div>
+        <div data-account-tools hidden data-kamu-api-origin="https://kamu-api.kamutales.com" data-tauth-origin="https://kamu-api.kamutales.com" data-tauth-tenant="kamu">
+        <p role="status" data-settings-capabilities-status></p>
+        <div data-settings-item="password">
+        <details class="settings-account-details" data-settings-credential="link" hidden><summary>Добавяне на имейл и парола</summary><mpr-account-panel locale="bg" action="password-link-start" auth-target="#kamu-auth"></mpr-account-panel><p data-settings-link-pending hidden>Проверете имейла си. За да завършите свързването, отворете връзката със същия акаунт.</p></details>
+        <details class="settings-account-details" data-settings-credential="change" hidden><summary>Промяна на паролата</summary><mpr-account-panel locale="bg" action="password-change" auth-target="#kamu-auth"></mpr-account-panel></details>
+        </div>
+        </div>
+        <section aria-label="Плащане на абонамента">
+      <button type="button" class="primary-action" data-checkout-start disabled>Отваряне на прозореца за плащане</button>
+      <p role="status" aria-live="polite" data-checkout-status data-state="signed-out">Влезте в профила си, за да продължите.</p>
+      <a href="/account/" data-checkout-return hidden>Обратно към профила</a>
+    </section></div></section>
+</main>
+<footer class="site-footer shell"><nav class="footer-policy-links" aria-label="Абонамент и правила">
+    <a href="../../privacy.html" hreflang="en" aria-label="Поверителност (на английски)">Поверителност</a>
+    <a href="../../account-deletion.html" hreflang="en" aria-label="Изтриване на акаунт (на английски)">Изтриване на акаунт</a>
+    <a href="../../terms.html" hreflang="en" aria-label="Условия (на английски)">Условия</a>
+    <a href="../../subscription.html" hreflang="en" aria-label="Абонамент за Kamu Tales Pro (на английски)">Абонамент за Kamu Tales Pro</a>
+    <a href="../../refunds.html" hreflang="en" aria-label="Възстановяване на суми (на английски)">Възстановяване на суми</a>
+  </nav></footer>
+
+
+</body>
+</html>

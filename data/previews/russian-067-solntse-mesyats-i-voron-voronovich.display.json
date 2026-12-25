@@ -1,0 +1,333 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "solntse-mesyats-i-voron-voronovich",
+  "storyPath": "russian/067-solntse-mesyats-i-voron-voronovich.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-067-solntse-mesyats-i-voron-voronovich.txt",
+    "sha256": "ad46b34772dcc33e7765338c9d1120ad32e245c5b7c9c699a93fbec83b488bb2"
+  },
+  "readerAuthority": {
+    "story_id": "solntse-mesyats-i-voron-voronovich",
+    "package_id": "reader-preservation-5908d0c050d9b74ade7100603ef165e2",
+    "version_id": "reader-version-e2e70dce498f0f866c304215b88d29b1",
+    "language": "ru",
+    "text_id": "display-text-c0afea82fbebdaa343210b8f2921549e"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-c0afea82fbebdaa343210b8f2921549e-paragraph-1",
+      "start": 0,
+      "end": 89
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Жили",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "старик",
+      "start": 5,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "со",
+      "start": 12,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "старухой",
+      "start": 15,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-8",
+      "order": 8,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 24,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "и",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "было",
+      "start": 27,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "у",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "них",
+      "start": 34,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "три",
+      "start": 38,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "дочери",
+      "start": 42,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-21",
+      "order": 21,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "Пошёл",
+      "start": 50,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "однажды",
+      "start": 56,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "старик",
+      "start": 64,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "в",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 72,
+      "end": 73
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "амбар",
+      "start": 73,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 78,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "за",
+      "start": 79,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 81,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "крупой",
+      "start": 82,
+      "end": 88
+    },
+    {
+      "token_id": "display-text-c0afea82fbebdaa343210b8f2921549e-token-36",
+      "order": 36,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 88,
+      "end": 89
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-c0afea82fbebdaa343210b8f2921549e-paragraph-1",
+      "start": 0,
+      "end": 89,
+      "lines": [
+        "Жили старик со старухой, и было у них три дочери. Пошёл однажды старик в амбар за крупой."
+      ],
+      "text": "Жили старик со старухой, и было у них три дочери. Пошёл однажды старик в амбар за крупой."
+    }
+  ],
+  "plainText": "Жили старик со старухой, и было у них три дочери. Пошёл однажды старик в амбар за крупой.",
+  "plainTextSha256": "ad46b34772dcc33e7765338c9d1120ad32e245c5b7c9c699a93fbec83b488bb2",
+  "wordCount": 17,
+  "characterCount": 89,
+  "sha256": "cbdadc8210cf02b4583a21f7c070fdcc03a3c0a8d3bb8c61cb577e3b64387026"
+}

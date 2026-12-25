@@ -1,0 +1,421 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "ptichiy-yazyk",
+  "storyPath": "russian/075-ptichiy-yazyk.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-075-ptichiy-yazyk.txt",
+    "sha256": "5b42819d6d06c298e59a3266b77df90d9c2555c9c5c3bf6efd049d74157bc527"
+  },
+  "readerAuthority": {
+    "story_id": "ptichiy-yazyk",
+    "package_id": "reader-preservation-d8a715e63c8fa25873e05dcc3c61894a",
+    "version_id": "reader-version-1c9af419fdb2306e4b52859cb4389cf5",
+    "language": "ru",
+    "text_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-paragraph-1",
+      "start": 0,
+      "end": 87
+    },
+    {
+      "paragraph_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-paragraph-2",
+      "start": 89,
+      "end": 116
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "В",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "одном",
+      "start": 2,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "городе",
+      "start": 8,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "жили",
+      "start": 15,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "купец",
+      "start": 20,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "с",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "купчихой",
+      "start": 28,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-14",
+      "order": 14,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "Был",
+      "start": 38,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "у",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "них",
+      "start": 44,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "сын",
+      "start": 48,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 51,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "Василий",
+      "start": 52,
+      "end": 59
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-25",
+      "order": 25,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 59,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "мальчик",
+      "start": 61,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "умный",
+      "start": 69,
+      "end": 74
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 74,
+      "end": 75
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "не",
+      "start": 75,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "по",
+      "start": 78,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 80,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "годам",
+      "start": 81,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-36",
+      "order": 36,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 86,
+      "end": 87
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 87,
+      "end": 89
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "Однажды",
+      "start": 89,
+      "end": 96
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 96,
+      "end": 97
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "обедали",
+      "start": 97,
+      "end": 104
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 104,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "они",
+      "start": 105,
+      "end": 108
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 108,
+      "end": 109
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "втроём",
+      "start": 109,
+      "end": 115
+    },
+    {
+      "token_id": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-token-45",
+      "order": 45,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 115,
+      "end": 116
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-paragraph-1",
+      "start": 0,
+      "end": 87,
+      "lines": [
+        "В одном городе жили купец с купчихой. Был у них сын Василий, мальчик умный не по годам."
+      ],
+      "text": "В одном городе жили купец с купчихой. Был у них сын Василий, мальчик умный не по годам."
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "display-text-a40883b2a8b8007b13bda62b2bcd05e7-paragraph-2",
+      "start": 89,
+      "end": 116,
+      "lines": [
+        "Однажды обедали они втроём."
+      ],
+      "text": "Однажды обедали они втроём."
+    }
+  ],
+  "plainText": "В одном городе жили купец с купчихой. Был у них сын Василий, мальчик умный не по годам.\n\nОднажды обедали они втроём.",
+  "plainTextSha256": "5b42819d6d06c298e59a3266b77df90d9c2555c9c5c3bf6efd049d74157bc527",
+  "wordCount": 21,
+  "characterCount": 116,
+  "sha256": "359b0851022c458a4649a585b1a851ca12a7eb5ef876587f775dc8bce2621351"
+}

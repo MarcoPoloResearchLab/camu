@@ -1,0 +1,477 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "konnla-i-volshebnaya-deva",
+  "storyPath": "irish/080-connla-and-the-fairy-maiden-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/irish-080-connla-and-the-fairy-maiden-ru.txt",
+    "sha256": "23c424d079b2eda5c0696dcb7ad27dcb41995fdad843f69d1d6d2c41d02a335c"
+  },
+  "readerAuthority": {
+    "story_id": "konnla-i-volshebnaya-deva",
+    "package_id": "reader-preservation-0612fb3936437f27c96535dc8e2ba167",
+    "version_id": "reader-version-38693b88e7ce8bbff7f8c242803b21fe",
+    "language": "ru",
+    "text_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-paragraph-1",
+      "start": 0,
+      "end": 140
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Коннла",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "Рыжеволосый",
+      "start": 7,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "был",
+      "start": 19,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "сыном",
+      "start": 23,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "Конна",
+      "start": 29,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "Ста",
+      "start": 35,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "Битв",
+      "start": 39,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-14",
+      "order": 14,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 44,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "Однажды",
+      "start": 45,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 52,
+      "end": 53
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "он",
+      "start": 53,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "стоял",
+      "start": 56,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 61,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "рядом",
+      "start": 62,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 67,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "с",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "отцом",
+      "start": 70,
+      "end": 75
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 75,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "на",
+      "start": 76,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 78,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "высоте",
+      "start": 79,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 85,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "Усна",
+      "start": 86,
+      "end": 90
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 90,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "и",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 92,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "увидел",
+      "start": 93,
+      "end": 99
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-37",
+      "order": 37,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 99,
+      "end": 100
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-38",
+      "order": 38,
+      "kind": "space",
+      "value": " ",
+      "start": 100,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-39",
+      "order": 39,
+      "kind": "word",
+      "value": "как",
+      "start": 101,
+      "end": 104
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-40",
+      "order": 40,
+      "kind": "space",
+      "value": " ",
+      "start": 104,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-41",
+      "order": 41,
+      "kind": "word",
+      "value": "к",
+      "start": 105,
+      "end": 106
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-42",
+      "order": 42,
+      "kind": "space",
+      "value": " ",
+      "start": 106,
+      "end": 107
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-43",
+      "order": 43,
+      "kind": "word",
+      "value": "нему",
+      "start": 107,
+      "end": 111
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-44",
+      "order": 44,
+      "kind": "space",
+      "value": " ",
+      "start": 111,
+      "end": 112
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-45",
+      "order": 45,
+      "kind": "word",
+      "value": "идет",
+      "start": 112,
+      "end": 116
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-46",
+      "order": 46,
+      "kind": "space",
+      "value": " ",
+      "start": 116,
+      "end": 117
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-47",
+      "order": 47,
+      "kind": "word",
+      "value": "дева",
+      "start": 117,
+      "end": 121
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-48",
+      "order": 48,
+      "kind": "space",
+      "value": " ",
+      "start": 121,
+      "end": 122
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-49",
+      "order": 49,
+      "kind": "word",
+      "value": "в",
+      "start": 122,
+      "end": 123
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-50",
+      "order": 50,
+      "kind": "space",
+      "value": " ",
+      "start": 123,
+      "end": 124
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-51",
+      "order": 51,
+      "kind": "word",
+      "value": "странном",
+      "start": 124,
+      "end": 132
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-52",
+      "order": 52,
+      "kind": "space",
+      "value": " ",
+      "start": 132,
+      "end": 133
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-53",
+      "order": 53,
+      "kind": "word",
+      "value": "наряде",
+      "start": 133,
+      "end": 139
+    },
+    {
+      "token_id": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-token-54",
+      "order": 54,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 139,
+      "end": 140
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-27683fd0b244d71bbc5d5a7f201b33e9-paragraph-1",
+      "start": 0,
+      "end": 140,
+      "lines": [
+        "Коннла Рыжеволосый был сыном Конна Ста Битв. Однажды он стоял рядом с отцом на высоте Усна и увидел, как к нему идет дева в странном наряде."
+      ],
+      "text": "Коннла Рыжеволосый был сыном Конна Ста Битв. Однажды он стоял рядом с отцом на высоте Усна и увидел, как к нему идет дева в странном наряде."
+    }
+  ],
+  "plainText": "Коннла Рыжеволосый был сыном Конна Ста Битв. Однажды он стоял рядом с отцом на высоте Усна и увидел, как к нему идет дева в странном наряде.",
+  "plainTextSha256": "23c424d079b2eda5c0696dcb7ad27dcb41995fdad843f69d1d6d2c41d02a335c",
+  "wordCount": 26,
+  "characterCount": 140,
+  "sha256": "8d5328898ccaefd5a56b4375b3d795338f4f1e8830c1523ac881362c60837374"
+}

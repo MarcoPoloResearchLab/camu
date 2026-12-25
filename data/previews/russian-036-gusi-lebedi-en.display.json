@@ -1,0 +1,341 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "gusi-lebedi-en",
+  "storyPath": "russian/036-gusi-lebedi-en.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-036-gusi-lebedi-en.txt",
+    "sha256": "bd298f819801640195549d623b53da977d442bd7a725aad5a68f576ceb5e2b62"
+  },
+  "readerAuthority": {
+    "story_id": "gusi-lebedi-en",
+    "package_id": "reader-preservation-41505a91310b949dc48f0a23df0581cc",
+    "version_id": "reader-version-2a856affd42bb558fba406bd5faad228",
+    "language": "en",
+    "text_id": "display-text-e385c6795b52088034a18908d2d6ca0e"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-e385c6795b52088034a18908d2d6ca0e-paragraph-1",
+      "start": 0,
+      "end": 83
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "There",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "once",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "lived",
+      "start": 11,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "an",
+      "start": 17,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "old",
+      "start": 20,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "man",
+      "start": 24,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "and",
+      "start": 28,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "an",
+      "start": 32,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "old",
+      "start": 35,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "woman",
+      "start": 39,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-20",
+      "order": 20,
+      "kind": "punctuation",
+      "value": ";",
+      "start": 44,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "they",
+      "start": 46,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "had",
+      "start": 51,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 54,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "a",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "daughter",
+      "start": 57,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "and",
+      "start": 66,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "a",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "little",
+      "start": 72,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 78,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "son",
+      "start": 79,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-e385c6795b52088034a18908d2d6ca0e-token-37",
+      "order": 37,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 82,
+      "end": 83
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-e385c6795b52088034a18908d2d6ca0e-paragraph-1",
+      "start": 0,
+      "end": 83,
+      "lines": [
+        "There once lived an old man and an old woman; they had a daughter and a little son."
+      ],
+      "text": "There once lived an old man and an old woman; they had a daughter and a little son."
+    }
+  ],
+  "plainText": "There once lived an old man and an old woman; they had a daughter and a little son.",
+  "plainTextSha256": "bd298f819801640195549d623b53da977d442bd7a725aad5a68f576ceb5e2b62",
+  "wordCount": 18,
+  "characterCount": 83,
+  "sha256": "8ae82ad3c3f1429096cfd20fa58ac7fa69d57558274985fd868a076eb768ab78"
+}

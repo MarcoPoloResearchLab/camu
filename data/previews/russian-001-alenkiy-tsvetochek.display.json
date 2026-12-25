@@ -1,0 +1,253 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "alenkiy-tsvetochek",
+  "storyPath": "russian/001-alenkiy-tsvetochek.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-001-alenkiy-tsvetochek.txt",
+    "sha256": "d53e426000a730fa0d69d56397286be01b6dcbe26fcad635db06e90a0842179d"
+  },
+  "readerAuthority": {
+    "story_id": "alenkiy-tsvetochek",
+    "package_id": "reader-preservation-645c438dd9d705438b2cc2bd0584a522",
+    "version_id": "reader-version-059f5cf1ce93458c999f1804dd76b92d",
+    "language": "ru",
+    "text_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-paragraph-1",
+      "start": 0,
+      "end": 79
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "В",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "некиим",
+      "start": 2,
+      "end": 8
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "царстве",
+      "start": 9,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-6",
+      "order": 6,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-7",
+      "order": 7,
+      "kind": "space",
+      "value": " ",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-8",
+      "order": 8,
+      "kind": "word",
+      "value": "в",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "некиим",
+      "start": 20,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "государстве",
+      "start": 27,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "жил",
+      "start": 39,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-15",
+      "order": 15,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "был",
+      "start": 43,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 46,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "богатый",
+      "start": 47,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 54,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "купец",
+      "start": 55,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-21",
+      "order": 21,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 61,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "именитый",
+      "start": 62,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "человек",
+      "start": 71,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-98138c32fbf7e6380ab8984e94b3f96d-token-26",
+      "order": 26,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 78,
+      "end": 79
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-98138c32fbf7e6380ab8984e94b3f96d-paragraph-1",
+      "start": 0,
+      "end": 79,
+      "lines": [
+        "В некиим царстве, в некиим государстве жил-был богатый купец, именитый человек."
+      ],
+      "text": "В некиим царстве, в некиим государстве жил-был богатый купец, именитый человек."
+    }
+  ],
+  "plainText": "В некиим царстве, в некиим государстве жил-был богатый купец, именитый человек.",
+  "plainTextSha256": "d53e426000a730fa0d69d56397286be01b6dcbe26fcad635db06e90a0842179d",
+  "wordCount": 12,
+  "characterCount": 79,
+  "sha256": "c72a69912032819ba8d7829300817e331b75ad00254021702ba1f8b2a0a33950"
+}

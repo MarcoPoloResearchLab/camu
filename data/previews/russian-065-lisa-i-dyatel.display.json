@@ -1,0 +1,421 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "lisa-i-dyatel",
+  "storyPath": "russian/065-lisa-i-dyatel.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-065-lisa-i-dyatel.txt",
+    "sha256": "3cc6966443eb86d4c90d53c4d4f484c7508ec6904e509c142b30f88f6f5cca14"
+  },
+  "readerAuthority": {
+    "story_id": "lisa-i-dyatel",
+    "package_id": "reader-preservation-39b3ab98658074dbbc5f1ee4ef187e3e",
+    "version_id": "reader-version-e1d1fbbf4755a4520f7c0d69eec00b31",
+    "language": "ru",
+    "text_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-paragraph-1",
+      "start": 0,
+      "end": 93
+    },
+    {
+      "paragraph_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-paragraph-2",
+      "start": 95,
+      "end": 118
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Жил",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-2",
+      "order": 2,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 3,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "был",
+      "start": 4,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "дятел",
+      "start": 8,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 13,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "на",
+      "start": 14,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "старом",
+      "start": 17,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "дубу",
+      "start": 24,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-12",
+      "order": 12,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 29,
+      "end": 30
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "Выдолбил",
+      "start": 30,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "он",
+      "start": 39,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "тёплое",
+      "start": 42,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "гнездо",
+      "start": 49,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-21",
+      "order": 21,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "снёс",
+      "start": 57,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 61,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "три",
+      "start": 62,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "яичка",
+      "start": 66,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "и",
+      "start": 72,
+      "end": 73
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 73,
+      "end": 74
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "вывел",
+      "start": 74,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 79,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "трёх",
+      "start": 80,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "птенцов",
+      "start": 85,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-36",
+      "order": 36,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 92,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 93,
+      "end": 95
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "Повадилась",
+      "start": 95,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 105,
+      "end": 106
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "к",
+      "start": 106,
+      "end": 107
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 107,
+      "end": 108
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "дубу",
+      "start": 108,
+      "end": 112
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 112,
+      "end": 113
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "лиса",
+      "start": 113,
+      "end": 117
+    },
+    {
+      "token_id": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-token-45",
+      "order": 45,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 117,
+      "end": 118
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-paragraph-1",
+      "start": 0,
+      "end": 93,
+      "lines": [
+        "Жил-был дятел на старом дубу. Выдолбил он тёплое гнездо, снёс три яичка и вывел трёх птенцов."
+      ],
+      "text": "Жил-был дятел на старом дубу. Выдолбил он тёплое гнездо, снёс три яичка и вывел трёх птенцов."
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "display-text-8586de0a4cc8b9b4ae9c76a930136eac-paragraph-2",
+      "start": 95,
+      "end": 118,
+      "lines": [
+        "Повадилась к дубу лиса."
+      ],
+      "text": "Повадилась к дубу лиса."
+    }
+  ],
+  "plainText": "Жил-был дятел на старом дубу. Выдолбил он тёплое гнездо, снёс три яичка и вывел трёх птенцов.\n\nПовадилась к дубу лиса.",
+  "plainTextSha256": "3cc6966443eb86d4c90d53c4d4f484c7508ec6904e509c142b30f88f6f5cca14",
+  "wordCount": 21,
+  "characterCount": 118,
+  "sha256": "348f290de25f72ec35c0a3bf64891c8174118360f3703f8978935e3bd63832b8"
+}

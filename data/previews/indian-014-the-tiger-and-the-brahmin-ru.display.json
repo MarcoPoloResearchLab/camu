@@ -1,0 +1,285 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "the-tiger-and-the-brahmin-ru",
+  "storyPath": "indian/014-the-tiger-and-the-brahmin-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/indian-014-the-tiger-and-the-brahmin-ru.txt",
+    "sha256": "c508059e5a89c3c1c2bad99f8867c9e37b0bf69b4675af30d20a57adf0a6af22"
+  },
+  "readerAuthority": {
+    "story_id": "the-tiger-and-the-brahmin-ru",
+    "package_id": "reader-preservation-db350743b8ce02532e7fdedff7f3b729",
+    "version_id": "reader-version-2b822c972e1bc2f92d69d615983b8815",
+    "language": "ru",
+    "text_id": "display-text-5ba6465125d8579236ef5040e75e27c1"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-5ba6465125d8579236ef5040e75e27c1-paragraph-1",
+      "start": 0,
+      "end": 21
+    },
+    {
+      "paragraph_id": "display-text-5ba6465125d8579236ef5040e75e27c1-paragraph-2",
+      "start": 23,
+      "end": 66
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "ТИГР",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-2",
+      "order": 2,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-3",
+      "order": 3,
+      "kind": "space",
+      "value": " ",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-4",
+      "order": 4,
+      "kind": "word",
+      "value": "БРАХМАН",
+      "start": 6,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-5",
+      "order": 5,
+      "kind": "space",
+      "value": " ",
+      "start": 13,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-6",
+      "order": 6,
+      "kind": "word",
+      "value": "И",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-7",
+      "order": 7,
+      "kind": "space",
+      "value": " ",
+      "start": 15,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-8",
+      "order": 8,
+      "kind": "word",
+      "value": "ШАКАЛ",
+      "start": 16,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 21,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "Жил",
+      "start": 23,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-11",
+      "order": 11,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "был",
+      "start": 27,
+      "end": 30
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 30,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "тигр",
+      "start": 31,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-15",
+      "order": 15,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 35,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "и",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "однажды",
+      "start": 39,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 46,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "попал",
+      "start": 47,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 52,
+      "end": 53
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "он",
+      "start": 53,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "в",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "ловушку",
+      "start": 58,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-5ba6465125d8579236ef5040e75e27c1-token-28",
+      "order": 28,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 65,
+      "end": 66
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-5ba6465125d8579236ef5040e75e27c1-paragraph-1",
+      "start": 0,
+      "end": 21,
+      "lines": [
+        "ТИГР, БРАХМАН И ШАКАЛ"
+      ],
+      "text": "ТИГР, БРАХМАН И ШАКАЛ"
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "display-text-5ba6465125d8579236ef5040e75e27c1-paragraph-2",
+      "start": 23,
+      "end": 66,
+      "lines": [
+        "Жил-был тигр, и однажды попал он в ловушку."
+      ],
+      "text": "Жил-был тигр, и однажды попал он в ловушку."
+    }
+  ],
+  "plainText": "ТИГР, БРАХМАН И ШАКАЛ\n\nЖил-был тигр, и однажды попал он в ловушку.",
+  "plainTextSha256": "c508059e5a89c3c1c2bad99f8867c9e37b0bf69b4675af30d20a57adf0a6af22",
+  "wordCount": 13,
+  "characterCount": 66,
+  "sha256": "d31c243238d246d3c9efe78dfe3da7a7be9917ec8f89b4d992d8d7305353bf0d"
+}

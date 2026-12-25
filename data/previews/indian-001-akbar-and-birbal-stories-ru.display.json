@@ -1,0 +1,285 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "akbar-and-birbal-stories-ru",
+  "storyPath": "indian/001-akbar-and-birbal-stories-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/indian-001-akbar-and-birbal-stories-ru.txt",
+    "sha256": "be0747bfa928c345991786449b6ac1b40344aa448ea02054a80cbaafc97d21e5"
+  },
+  "readerAuthority": {
+    "story_id": "akbar-and-birbal-stories-ru",
+    "package_id": "reader-preservation-082bd87fc4bb81097779e5e1205da14f",
+    "version_id": "reader-version-b4c5c81433f16d152ee22882962900fc",
+    "language": "ru",
+    "text_id": "display-text-5f01bcb32d0eb15c6db644181b12deca"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-paragraph-1",
+      "start": 0,
+      "end": 87
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Сказки",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "об",
+      "start": 7,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "Акбаре",
+      "start": 10,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "и",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "Бирбале",
+      "start": 19,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-11",
+      "order": 11,
+      "kind": "punctuation",
+      "value": "—",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "это",
+      "start": 29,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "вечная",
+      "start": 33,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 39,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "и",
+      "start": 40,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "любимая",
+      "start": 42,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "часть",
+      "start": 50,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "поучительных",
+      "start": 56,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "историй",
+      "start": 69,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 76,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "для",
+      "start": 77,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 80,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "детей",
+      "start": 81,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-5f01bcb32d0eb15c6db644181b12deca-token-30",
+      "order": 30,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 86,
+      "end": 87
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-5f01bcb32d0eb15c6db644181b12deca-paragraph-1",
+      "start": 0,
+      "end": 87,
+      "lines": [
+        "Сказки об Акбаре и Бирбале — это вечная и любимая часть поучительных историй для детей."
+      ],
+      "text": "Сказки об Акбаре и Бирбале — это вечная и любимая часть поучительных историй для детей."
+    }
+  ],
+  "plainText": "Сказки об Акбаре и Бирбале — это вечная и любимая часть поучительных историй для детей.",
+  "plainTextSha256": "be0747bfa928c345991786449b6ac1b40344aa448ea02054a80cbaafc97d21e5",
+  "wordCount": 14,
+  "characterCount": 87,
+  "sha256": "7ee4b1d1baca63ace6777b7bd70f14c5f9d3fa530d33427ebd0c3f910ec65492"
+}

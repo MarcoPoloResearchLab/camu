@@ -1,0 +1,333 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "lisa-i-rak",
+  "storyPath": "russian/066-lisa-i-rak.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-066-lisa-i-rak.txt",
+    "sha256": "aadc4f245d975bc3276c4f374d66a5b6626e7aa86ebedb95ed344ea38da81831"
+  },
+  "readerAuthority": {
+    "story_id": "lisa-i-rak",
+    "package_id": "reader-preservation-92cf962c73eaddeda35137bf6f6bc7ef",
+    "version_id": "reader-version-52fc1d50fbc3dc87b0eef71e06730fe1",
+    "language": "ru",
+    "text_id": "display-text-032a05020958d4631ff1014fc238c33b"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-032a05020958d4631ff1014fc238c33b-paragraph-1",
+      "start": 0,
+      "end": 101
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Стояли",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "как",
+      "start": 7,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-4",
+      "order": 4,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "то",
+      "start": 11,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 13,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "лиса",
+      "start": 14,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "и",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "рак",
+      "start": 21,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 24,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "у",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "лесной",
+      "start": 27,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "тропинки",
+      "start": 34,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-18",
+      "order": 18,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "Лиса",
+      "start": 44,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "хвостом",
+      "start": 49,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "помахивает",
+      "start": 57,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-25",
+      "order": 25,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 67,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "лапками",
+      "start": 69,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 76,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "землю",
+      "start": 77,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 82,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "мнёт",
+      "start": 83,
+      "end": 87
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 87,
+      "end": 88
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "и",
+      "start": 88,
+      "end": 89
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 89,
+      "end": 90
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "хвастается",
+      "start": 90,
+      "end": 100
+    },
+    {
+      "token_id": "display-text-032a05020958d4631ff1014fc238c33b-token-36",
+      "order": 36,
+      "kind": "punctuation",
+      "value": ":",
+      "start": 100,
+      "end": 101
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-032a05020958d4631ff1014fc238c33b-paragraph-1",
+      "start": 0,
+      "end": 101,
+      "lines": [
+        "Стояли как-то лиса и рак у лесной тропинки. Лиса хвостом помахивает, лапками землю мнёт и хвастается:"
+      ],
+      "text": "Стояли как-то лиса и рак у лесной тропинки. Лиса хвостом помахивает, лапками землю мнёт и хвастается:"
+    }
+  ],
+  "plainText": "Стояли как-то лиса и рак у лесной тропинки. Лиса хвостом помахивает, лапками землю мнёт и хвастается:",
+  "plainTextSha256": "aadc4f245d975bc3276c4f374d66a5b6626e7aa86ebedb95ed344ea38da81831",
+  "wordCount": 17,
+  "characterCount": 101,
+  "sha256": "8e82658a9b77c88b15141b75d6caeb42d4db70b32113215449784cf26664e2d5"
+}

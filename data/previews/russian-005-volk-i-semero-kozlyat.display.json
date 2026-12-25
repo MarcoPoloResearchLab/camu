@@ -1,0 +1,405 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "volk-i-semero-kozlyat",
+  "storyPath": "russian/005-volk-i-semero-kozlyat.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-005-volk-i-semero-kozlyat.txt",
+    "sha256": "77cb67bee12b09e29db59cb1ca46cfc659464f5f87572ab024586914bdae6127"
+  },
+  "readerAuthority": {
+    "story_id": "volk-i-semero-kozlyat",
+    "package_id": "reader-preservation-4872f2e82bce14d4d6608a2e0549c1cc",
+    "version_id": "reader-version-ab25a325d27c9512b9f458555f1f35c5",
+    "language": "ru",
+    "text_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-paragraph-1",
+      "start": 0,
+      "end": 111
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Жила",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-2",
+      "order": 2,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "была",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "старая",
+      "start": 10,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "коза",
+      "start": 17,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-8",
+      "order": 8,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 21,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "Было",
+      "start": 23,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "у",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 29,
+      "end": 30
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "ней",
+      "start": 30,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "семеро",
+      "start": 34,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 40,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "козлят",
+      "start": 41,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-19",
+      "order": 19,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "и",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "она",
+      "start": 51,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 54,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "их",
+      "start": 55,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "так",
+      "start": 58,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 61,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "любила",
+      "start": 62,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-30",
+      "order": 30,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "как",
+      "start": 70,
+      "end": 73
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 73,
+      "end": 74
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "может",
+      "start": 74,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 79,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "любить",
+      "start": 80,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 86,
+      "end": 87
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "своих",
+      "start": 87,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 92,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "детей",
+      "start": 93,
+      "end": 98
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 98,
+      "end": 99
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "только",
+      "start": 99,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 105,
+      "end": 106
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "мать",
+      "start": 106,
+      "end": 110
+    },
+    {
+      "token_id": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-token-45",
+      "order": 45,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 110,
+      "end": 111
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-7f2c037f10c334c100e9dc1df0bdda5b-paragraph-1",
+      "start": 0,
+      "end": 111,
+      "lines": [
+        "Жила-была старая коза. Было у ней семеро козлят, и она их так любила, как может любить своих детей только мать."
+      ],
+      "text": "Жила-была старая коза. Было у ней семеро козлят, и она их так любила, как может любить своих детей только мать."
+    }
+  ],
+  "plainText": "Жила-была старая коза. Было у ней семеро козлят, и она их так любила, как может любить своих детей только мать.",
+  "plainTextSha256": "77cb67bee12b09e29db59cb1ca46cfc659464f5f87572ab024586914bdae6127",
+  "wordCount": 21,
+  "characterCount": 111,
+  "sha256": "d60355c8e0a3ca46c91b4faeac971d726ae16cecc8bb74dc99472d00cd8c3857"
+}

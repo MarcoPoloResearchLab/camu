@@ -1,0 +1,221 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "lisa-zayats-i-petuh-en",
+  "storyPath": "russian/044-lisa-zayats-i-petuh-en.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-044-lisa-zayats-i-petuh-en.txt",
+    "sha256": "fbd2c530002b297e7b1a70f15d776c54a5639f1af83ead589d07e33c0ab85b52"
+  },
+  "readerAuthority": {
+    "story_id": "lisa-zayats-i-petuh-en",
+    "package_id": "reader-preservation-0b55503f30a57972d6c4979315c60a3f",
+    "version_id": "reader-version-ac7dd38d82bc929d74691e27f6cf4a3b",
+    "language": "en",
+    "text_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-paragraph-1",
+      "start": 0,
+      "end": 46
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Once",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "upon",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "a",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "time",
+      "start": 12,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "there",
+      "start": 17,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "lived",
+      "start": 23,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "a",
+      "start": 29,
+      "end": 30
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 30,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "Fox",
+      "start": 31,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "and",
+      "start": 35,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "a",
+      "start": 39,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 40,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "Hare",
+      "start": 41,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-3fa39abb366b4ff30c051abdbad7cc56-token-22",
+      "order": 22,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 45,
+      "end": 46
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-3fa39abb366b4ff30c051abdbad7cc56-paragraph-1",
+      "start": 0,
+      "end": 46,
+      "lines": [
+        "Once upon a time there lived a Fox and a Hare."
+      ],
+      "text": "Once upon a time there lived a Fox and a Hare."
+    }
+  ],
+  "plainText": "Once upon a time there lived a Fox and a Hare.",
+  "plainTextSha256": "fbd2c530002b297e7b1a70f15d776c54a5639f1af83ead589d07e33c0ab85b52",
+  "wordCount": 11,
+  "characterCount": 46,
+  "sha256": "c50d2ca1660c53f2e438a509b7e0d384dfdf3dcd4c30b3b4047ed5b854dd1727"
+}

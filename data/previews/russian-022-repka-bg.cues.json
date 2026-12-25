@@ -1,0 +1,104 @@
+{
+  "schema": "kamu.reader-synchronization.v1",
+  "readerAuthority": {
+    "story_id": "repka-bg",
+    "package_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84",
+    "version_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-2026-12-24-package-e02ea1dfd04e13cab0ac3a31b25a4d84",
+    "language": "bg",
+    "text_id": "source-5030f8237320995529c22e31daa1277a"
+  },
+  "displayText": {
+    "path": "data/previews/russian-022-repka-bg.display.json",
+    "sha256": "ec6895951623faa7925c762a5971b14898e2d61ffc37932cbc46522e1ed3b90f",
+    "sourceSha256": "172ca17790098e904b85c57587e4605be610d3e3cd5709416e08925185d226f7"
+  },
+  "durationSeconds": 13.073,
+  "synchronization_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-sync",
+  "text_id": "source-5030f8237320995529c22e31daa1277a",
+  "audio_id": "narration-audio-db5903f79df3e7f282b5031dfcd13673",
+  "time_unit": "seconds",
+  "cues": [
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-1",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-1"
+      ],
+      "start": 0.12,
+      "end": 0.92
+    },
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-2",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-3"
+      ],
+      "start": 1.04,
+      "end": 1.46
+    },
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-3",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-5"
+      ],
+      "start": 1.5,
+      "end": 1.96
+    },
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-4",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-7"
+      ],
+      "start": 2.38,
+      "end": 2.46
+    },
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-5",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-9"
+      ],
+      "start": 2.58,
+      "end": 3.04
+    },
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-6",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-14"
+      ],
+      "start": 3.3,
+      "end": 4.14
+    },
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-7",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-17"
+      ],
+      "start": 4.7,
+      "end": 5.24
+    },
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-8",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-20",
+        "source-5030f8237320995529c22e31daa1277a-token-22"
+      ],
+      "start": 6.02,
+      "end": 7.14
+    },
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-9",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-25"
+      ],
+      "start": 8.5,
+      "end": 9.12
+    },
+    {
+      "cue_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84-cue-10",
+      "token_ids": [
+        "source-5030f8237320995529c22e31daa1277a-token-27",
+        "source-5030f8237320995529c22e31daa1277a-token-29"
+      ],
+      "start": 9.92,
+      "end": 12.56
+    }
+  ]
+}
