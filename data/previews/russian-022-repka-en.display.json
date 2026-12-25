@@ -1,0 +1,397 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "repka-en",
+  "storyPath": "russian/022-repka-en.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-022-repka-en.txt",
+    "sha256": "794eb7a1f9a1fa0e5e213a9c9cae5d9359b7246e60b779604e69c8ed366f4635"
+  },
+  "readerAuthority": {
+    "story_id": "repka-en",
+    "package_id": "reader-38-image-a586cd2bb442bac09830d8e91a2c747c-package-ad35db75d82bb205cf57daa50cd1bb86",
+    "version_id": "reader-38-image-a586cd2bb442bac09830d8e91a2c747c-2026-12-22-package-ad35db75d82bb205cf57daa50cd1bb86",
+    "language": "en",
+    "text_id": "source-62ada7230f20d336c34a596faf4320ab"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "source-62ada7230f20d336c34a596faf4320ab-paragraph-1",
+      "start": 0,
+      "end": 34
+    },
+    {
+      "paragraph_id": "source-62ada7230f20d336c34a596faf4320ab-paragraph-2",
+      "start": 36,
+      "end": 96
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Grandpa",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "planted",
+      "start": 8,
+      "end": 15
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 15,
+      "end": 16
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "a",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "turnip",
+      "start": 18,
+      "end": 24
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 24,
+      "end": 25
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "and",
+      "start": 25,
+      "end": 28
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "said",
+      "start": 29,
+      "end": 33
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-12",
+      "order": 12,
+      "kind": "punctuation",
+      "value": ":",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 34,
+      "end": 36
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-14",
+      "order": 14,
+      "kind": "punctuation",
+      "value": "—",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "Grow",
+      "start": 38,
+      "end": 42
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-17",
+      "order": 17,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "turnip",
+      "start": 44,
+      "end": 50
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-20",
+      "order": 20,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 51,
+      "end": 52
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "grow",
+      "start": 52,
+      "end": 56
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "sweet",
+      "start": 57,
+      "end": 62
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-25",
+      "order": 25,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 62,
+      "end": 63
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "so",
+      "start": 64,
+      "end": 66
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "sweet",
+      "start": 67,
+      "end": 72
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-30",
+      "order": 30,
+      "kind": "punctuation",
+      "value": "!",
+      "start": 72,
+      "end": 73
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 73,
+      "end": 74
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "Grow",
+      "start": 74,
+      "end": 78
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 78,
+      "end": 79
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "big",
+      "start": 79,
+      "end": 82
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-35",
+      "order": 35,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 82,
+      "end": 83
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": " ",
+      "start": 83,
+      "end": 84
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-37",
+      "order": 37,
+      "kind": "word",
+      "value": "so",
+      "start": 84,
+      "end": 86
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-38",
+      "order": 38,
+      "kind": "space",
+      "value": " ",
+      "start": 86,
+      "end": 87
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-39",
+      "order": 39,
+      "kind": "word",
+      "value": "very",
+      "start": 87,
+      "end": 91
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-40",
+      "order": 40,
+      "kind": "space",
+      "value": " ",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-41",
+      "order": 41,
+      "kind": "word",
+      "value": "big",
+      "start": 92,
+      "end": 95
+    },
+    {
+      "token_id": "source-62ada7230f20d336c34a596faf4320ab-token-42",
+      "order": 42,
+      "kind": "punctuation",
+      "value": "!",
+      "start": 95,
+      "end": 96
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "source-62ada7230f20d336c34a596faf4320ab-paragraph-1",
+      "start": 0,
+      "end": 34,
+      "lines": [
+        "Grandpa planted a turnip and said:"
+      ],
+      "text": "Grandpa planted a turnip and said:"
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "source-62ada7230f20d336c34a596faf4320ab-paragraph-2",
+      "start": 36,
+      "end": 96,
+      "lines": [
+        "— Grow, turnip, grow sweet, so sweet! Grow big, so very big!"
+      ],
+      "text": "— Grow, turnip, grow sweet, so sweet! Grow big, so very big!"
+    }
+  ],
+  "plainText": "Grandpa planted a turnip and said:\n\n— Grow, turnip, grow sweet, so sweet! Grow big, so very big!",
+  "plainTextSha256": "794eb7a1f9a1fa0e5e213a9c9cae5d9359b7246e60b779604e69c8ed366f4635",
+  "wordCount": 17,
+  "characterCount": 96,
+  "sha256": "cc19b6343e3257fa7eaf9c86540e651b28546fd3e9403d1ea231b9d38d2694e8"
+}

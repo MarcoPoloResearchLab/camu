@@ -1,0 +1,317 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "mesto-tantsev-fey",
+  "storyPath": "irish/066-the-fairies-dancing-place-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/irish-066-the-fairies-dancing-place-ru.txt",
+    "sha256": "97eb6fd811acd14c68ee734b2f4c732362fa0e8ecbb408b7725422176f168ba1"
+  },
+  "readerAuthority": {
+    "story_id": "mesto-tantsev-fey",
+    "package_id": "reader-preservation-e1e798d2e4a0dacf9155a3d859985e3e",
+    "version_id": "reader-version-f65fe9689c765d7a50037a4cc61380df",
+    "language": "ru",
+    "text_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-paragraph-1",
+      "start": 0,
+      "end": 85
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Ланти",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "Маккласки",
+      "start": 6,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 15,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "женился",
+      "start": 16,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-6",
+      "order": 6,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-7",
+      "order": 7,
+      "kind": "space",
+      "value": " ",
+      "start": 24,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-8",
+      "order": 8,
+      "kind": "word",
+      "value": "и",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-9",
+      "order": 9,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "конечно",
+      "start": 28,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-12",
+      "order": 12,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 35,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "ему",
+      "start": 37,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 40,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "понадобился",
+      "start": 41,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 52,
+      "end": 53
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "дом",
+      "start": 53,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-19",
+      "order": 19,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "где",
+      "start": 58,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 61,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "он",
+      "start": 62,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 64,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "мог",
+      "start": 65,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "бы",
+      "start": 69,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "жить",
+      "start": 72,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 76,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "с",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 78,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "женой",
+      "start": 79,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-c8873bc428eab6fac59cb0eae5a815ab-token-34",
+      "order": 34,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 84,
+      "end": 85
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-c8873bc428eab6fac59cb0eae5a815ab-paragraph-1",
+      "start": 0,
+      "end": 85,
+      "lines": [
+        "Ланти Маккласки женился, и, конечно, ему понадобился дом, где он мог бы жить с женой."
+      ],
+      "text": "Ланти Маккласки женился, и, конечно, ему понадобился дом, где он мог бы жить с женой."
+    }
+  ],
+  "plainText": "Ланти Маккласки женился, и, конечно, ему понадобился дом, где он мог бы жить с женой.",
+  "plainTextSha256": "97eb6fd811acd14c68ee734b2f4c732362fa0e8ecbb408b7725422176f168ba1",
+  "wordCount": 15,
+  "characterCount": 85,
+  "sha256": "3bc16454a26c614d7606770ccaeef3aca1cd96630c340b28d95db9949bb6a3b8"
+}

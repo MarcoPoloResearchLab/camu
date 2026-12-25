@@ -1,0 +1,349 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "kot-petuh-i-lisa-en",
+  "storyPath": "russian/034-kot-petuh-i-lisa-en.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-034-kot-petuh-i-lisa-en.txt",
+    "sha256": "825d286be2e9b3bce95ffa8d93ad00eb8dea589f97991c0109b62fd0080bc9cc"
+  },
+  "readerAuthority": {
+    "story_id": "kot-petuh-i-lisa-en",
+    "package_id": "reader-preservation-0ef85208aaef6a9541912b632fb3b641",
+    "version_id": "reader-version-b88d5676e602561ecf2efe4d146028fd",
+    "language": "en",
+    "text_id": "display-text-df8d57e6c4af517a2d56c201895519f1"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-df8d57e6c4af517a2d56c201895519f1-paragraph-1",
+      "start": 0,
+      "end": 81
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Once",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "upon",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "a",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "time",
+      "start": 12,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-8",
+      "order": 8,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "in",
+      "start": 18,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "a",
+      "start": 21,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "little",
+      "start": 23,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 29,
+      "end": 30
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "hut",
+      "start": 30,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "in",
+      "start": 34,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "the",
+      "start": 37,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 40,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "forest",
+      "start": 41,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-23",
+      "order": 23,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "there",
+      "start": 49,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 54,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "lived",
+      "start": 55,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "a",
+      "start": 61,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 62,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "cat",
+      "start": 63,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "and",
+      "start": 67,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "a",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": " ",
+      "start": 72,
+      "end": 73
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-37",
+      "order": 37,
+      "kind": "word",
+      "value": "rooster",
+      "start": 73,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-df8d57e6c4af517a2d56c201895519f1-token-38",
+      "order": 38,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 80,
+      "end": 81
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-df8d57e6c4af517a2d56c201895519f1-paragraph-1",
+      "start": 0,
+      "end": 81,
+      "lines": [
+        "Once upon a time, in a little hut in the forest, there lived a cat and a rooster."
+      ],
+      "text": "Once upon a time, in a little hut in the forest, there lived a cat and a rooster."
+    }
+  ],
+  "plainText": "Once upon a time, in a little hut in the forest, there lived a cat and a rooster.",
+  "plainTextSha256": "825d286be2e9b3bce95ffa8d93ad00eb8dea589f97991c0109b62fd0080bc9cc",
+  "wordCount": 18,
+  "characterCount": 81,
+  "sha256": "d46c069ebd2def0340508a2b3ac4e042ea69749ad5425138dd187847504bce71"
+}

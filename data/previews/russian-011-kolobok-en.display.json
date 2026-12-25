@@ -1,0 +1,437 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "kolobok-en",
+  "storyPath": "russian/011-kolobok-en.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-011-kolobok-en.txt",
+    "sha256": "fd8e39aef250065431406d5f6eaf52c5d898b22a27ef10051ff7a5969d7a7efe"
+  },
+  "readerAuthority": {
+    "story_id": "kolobok-en",
+    "package_id": "reader-38-image-d85e858bf7a0e9a336c2ab7dce5f15b9-package-77e2882cca18d07f3a7bc35df653e543",
+    "version_id": "reader-38-image-d85e858bf7a0e9a336c2ab7dce5f15b9-2026-12-24-package-77e2882cca18d07f3a7bc35df653e543",
+    "language": "en",
+    "text_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-paragraph-1",
+      "start": 0,
+      "end": 57
+    },
+    {
+      "paragraph_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-paragraph-2",
+      "start": 59,
+      "end": 101
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Once",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "upon",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "a",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "time",
+      "start": 12,
+      "end": 16
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "there",
+      "start": 17,
+      "end": 22
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "lived",
+      "start": 23,
+      "end": 28
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "an",
+      "start": 29,
+      "end": 31
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "old",
+      "start": 32,
+      "end": 35
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 35,
+      "end": 36
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "man",
+      "start": 36,
+      "end": 39
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 39,
+      "end": 40
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "and",
+      "start": 40,
+      "end": 43
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "an",
+      "start": 44,
+      "end": 46
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 46,
+      "end": 47
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "old",
+      "start": 47,
+      "end": 50
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "woman",
+      "start": 51,
+      "end": 56
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-26",
+      "order": 26,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 57,
+      "end": 59
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "One",
+      "start": 59,
+      "end": 62
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 62,
+      "end": 63
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "day",
+      "start": 63,
+      "end": 66
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "the",
+      "start": 67,
+      "end": 70
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "old",
+      "start": 71,
+      "end": 74
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 74,
+      "end": 75
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "man",
+      "start": 75,
+      "end": 78
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 78,
+      "end": 79
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "said",
+      "start": 79,
+      "end": 83
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 83,
+      "end": 84
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "to",
+      "start": 84,
+      "end": 86
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 86,
+      "end": 87
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "the",
+      "start": 87,
+      "end": 90
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 90,
+      "end": 91
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "old",
+      "start": 91,
+      "end": 94
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-45",
+      "order": 45,
+      "kind": "space",
+      "value": " ",
+      "start": 94,
+      "end": 95
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-46",
+      "order": 46,
+      "kind": "word",
+      "value": "woman",
+      "start": 95,
+      "end": 100
+    },
+    {
+      "token_id": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-token-47",
+      "order": 47,
+      "kind": "punctuation",
+      "value": ":",
+      "start": 100,
+      "end": 101
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-paragraph-1",
+      "start": 0,
+      "end": 57,
+      "lines": [
+        "Once upon a time there lived an old man and an old woman."
+      ],
+      "text": "Once upon a time there lived an old man and an old woman."
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "source-9ae3ee477e12d9a1b67c07fd7e6a7bec-paragraph-2",
+      "start": 59,
+      "end": 101,
+      "lines": [
+        "One day the old man said to the old woman:"
+      ],
+      "text": "One day the old man said to the old woman:"
+    }
+  ],
+  "plainText": "Once upon a time there lived an old man and an old woman.\n\nOne day the old man said to the old woman:",
+  "plainTextSha256": "fd8e39aef250065431406d5f6eaf52c5d898b22a27ef10051ff7a5969d7a7efe",
+  "wordCount": 23,
+  "characterCount": 101,
+  "sha256": "50bf2dec3ea19ffb4b5ea2ccd7bbbbb9f8cdd976dc3d449bb13cdd63fef2f4d9"
+}

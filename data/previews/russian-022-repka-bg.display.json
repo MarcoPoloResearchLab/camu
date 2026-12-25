@@ -1,0 +1,301 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "repka-bg",
+  "storyPath": "russian/022-repka-bg.md",
+  "language": "bg",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-022-repka-bg.txt",
+    "sha256": "172ca17790098e904b85c57587e4605be610d3e3cd5709416e08925185d226f7"
+  },
+  "readerAuthority": {
+    "story_id": "repka-bg",
+    "package_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-package-e02ea1dfd04e13cab0ac3a31b25a4d84",
+    "version_id": "reader-38-image-c9b3241c7ec325878a22eb2a0ed7522d-2026-12-24-package-e02ea1dfd04e13cab0ac3a31b25a4d84",
+    "language": "bg",
+    "text_id": "source-5030f8237320995529c22e31daa1277a"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "source-5030f8237320995529c22e31daa1277a-paragraph-1",
+      "start": 0,
+      "end": 26
+    },
+    {
+      "paragraph_id": "source-5030f8237320995529c22e31daa1277a-paragraph-2",
+      "start": 28,
+      "end": 84
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Посадил",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "дядо",
+      "start": 8,
+      "end": 12
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "ряпа",
+      "start": 13,
+      "end": 17
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "и",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "казва",
+      "start": 20,
+      "end": 25
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-10",
+      "order": 10,
+      "kind": "punctuation",
+      "value": ":",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 26,
+      "end": 28
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-12",
+      "order": 12,
+      "kind": "punctuation",
+      "value": "—",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 29,
+      "end": 30
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "Расти",
+      "start": 30,
+      "end": 35
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-15",
+      "order": 15,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 35,
+      "end": 36
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "ряпо",
+      "start": 37,
+      "end": 41
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-18",
+      "order": 18,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "сладка",
+      "start": 43,
+      "end": 49
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-21",
+      "order": 21,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "пресладка",
+      "start": 50,
+      "end": 59
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-23",
+      "order": 23,
+      "kind": "punctuation",
+      "value": "!",
+      "start": 59,
+      "end": 60
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "Расти",
+      "start": 61,
+      "end": 66
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "голяма",
+      "start": 67,
+      "end": 73
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-28",
+      "order": 28,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 73,
+      "end": 74
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "преголяма",
+      "start": 74,
+      "end": 83
+    },
+    {
+      "token_id": "source-5030f8237320995529c22e31daa1277a-token-30",
+      "order": 30,
+      "kind": "punctuation",
+      "value": "!",
+      "start": 83,
+      "end": 84
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "source-5030f8237320995529c22e31daa1277a-paragraph-1",
+      "start": 0,
+      "end": 26,
+      "lines": [
+        "Посадил дядо ряпа и казва:"
+      ],
+      "text": "Посадил дядо ряпа и казва:"
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "source-5030f8237320995529c22e31daa1277a-paragraph-2",
+      "start": 28,
+      "end": 84,
+      "lines": [
+        "— Расти, ряпо, сладка-пресладка! Расти голяма-преголяма!"
+      ],
+      "text": "— Расти, ряпо, сладка-пресладка! Расти голяма-преголяма!"
+    }
+  ],
+  "plainText": "Посадил дядо ряпа и казва:\n\n— Расти, ряпо, сладка-пресладка! Расти голяма-преголяма!",
+  "plainTextSha256": "172ca17790098e904b85c57587e4605be610d3e3cd5709416e08925185d226f7",
+  "wordCount": 12,
+  "characterCount": 84,
+  "sha256": "ec6895951623faa7925c762a5971b14898e2d61ffc37932cbc46522e1ed3b90f"
+}

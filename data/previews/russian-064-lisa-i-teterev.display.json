@@ -1,0 +1,405 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "lisa-i-teterev",
+  "storyPath": "russian/064-lisa-i-teterev.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-064-lisa-i-teterev.txt",
+    "sha256": "e6a07cb419b9a231cae869a636923940ec6238d1998e0329e1b30c3a0371df58"
+  },
+  "readerAuthority": {
+    "story_id": "lisa-i-teterev",
+    "package_id": "reader-preservation-f546ea0d38441b388c31879d7db9e493",
+    "version_id": "reader-version-b701a1d52a7250af6d70b181839e63a8",
+    "language": "ru",
+    "text_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-paragraph-1",
+      "start": 0,
+      "end": 101
+    },
+    {
+      "paragraph_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-paragraph-2",
+      "start": 103,
+      "end": 124
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Бежала",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "лиса",
+      "start": 7,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "по",
+      "start": 12,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "лесу",
+      "start": 15,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-8",
+      "order": 8,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "Видит",
+      "start": 21,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-11",
+      "order": 11,
+      "kind": "punctuation",
+      "value": ":",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "сидит",
+      "start": 28,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "на",
+      "start": 34,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "дереве",
+      "start": 37,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "тетерев",
+      "start": 44,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-20",
+      "order": 20,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 51,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 52,
+      "end": 53
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "Лиса",
+      "start": 53,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "подняла",
+      "start": 58,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "мордочку",
+      "start": 66,
+      "end": 74
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 74,
+      "end": 75
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "и",
+      "start": 75,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 76,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "говорит",
+      "start": 77,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "сладким",
+      "start": 85,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 92,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "голосом",
+      "start": 93,
+      "end": 100
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-35",
+      "order": 35,
+      "kind": "punctuation",
+      "value": ":",
+      "start": 100,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 101,
+      "end": 103
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-37",
+      "order": 37,
+      "kind": "punctuation",
+      "value": "—",
+      "start": 103,
+      "end": 104
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-38",
+      "order": 38,
+      "kind": "space",
+      "value": " ",
+      "start": 104,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-39",
+      "order": 39,
+      "kind": "word",
+      "value": "Терентий",
+      "start": 105,
+      "end": 113
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-40",
+      "order": 40,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 113,
+      "end": 114
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 114,
+      "end": 115
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "Терентий",
+      "start": 115,
+      "end": 123
+    },
+    {
+      "token_id": "display-text-efaa16e2e2fb8a51157779d32b5d0977-token-43",
+      "order": 43,
+      "kind": "punctuation",
+      "value": "!",
+      "start": 123,
+      "end": 124
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-efaa16e2e2fb8a51157779d32b5d0977-paragraph-1",
+      "start": 0,
+      "end": 101,
+      "lines": [
+        "Бежала лиса по лесу. Видит: сидит на дереве тетерев. Лиса подняла мордочку и говорит сладким голосом:"
+      ],
+      "text": "Бежала лиса по лесу. Видит: сидит на дереве тетерев. Лиса подняла мордочку и говорит сладким голосом:"
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "display-text-efaa16e2e2fb8a51157779d32b5d0977-paragraph-2",
+      "start": 103,
+      "end": 124,
+      "lines": [
+        "— Терентий, Терентий!"
+      ],
+      "text": "— Терентий, Терентий!"
+    }
+  ],
+  "plainText": "Бежала лиса по лесу. Видит: сидит на дереве тетерев. Лиса подняла мордочку и говорит сладким голосом:\n\n— Терентий, Терентий!",
+  "plainTextSha256": "e6a07cb419b9a231cae869a636923940ec6238d1998e0329e1b30c3a0371df58",
+  "wordCount": 18,
+  "characterCount": 124,
+  "sha256": "aeb202fe0ea9205e3821c887027a7165587d0c70e87c6fe6eba221d3747552d1"
+}

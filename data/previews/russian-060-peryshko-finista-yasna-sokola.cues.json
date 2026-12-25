@@ -1,0 +1,166 @@
+{
+  "schema": "kamu.reader-synchronization.v1",
+  "readerAuthority": {
+    "story_id": "peryshko-finista-yasna-sokola",
+    "package_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f",
+    "version_id": "reader-version-15a652a1df4d531b21c3352e09d5a8aa",
+    "language": "ru",
+    "text_id": "display-text-3c25c97ff7d570002a1ba41b0b4a7719"
+  },
+  "displayText": {
+    "path": "data/previews/russian-060-peryshko-finista-yasna-sokola.display.json",
+    "sha256": "7fbd1b2ea2ab427924629d2fcdf504c9b6a1341401524e3094ddaf7b20e6d71c",
+    "sourceSha256": "2dc13b59e19273d1a6e9f7640a474a432c6562d85c2bea4dc8ba58acf2c26169"
+  },
+  "durationSeconds": 11.84,
+  "synchronization_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-sync",
+  "text_id": "display-text-3c25c97ff7d570002a1ba41b0b4a7719",
+  "audio_id": "accepted-audio-03dabd2b9e748828ea8e97d981cfb9f2",
+  "time_unit": "seconds",
+  "cues": [
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-1",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-1"
+      ],
+      "start": 0.08,
+      "end": 0.3
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-2",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-3"
+      ],
+      "start": 0.38,
+      "end": 0.82
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-3",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-6"
+      ],
+      "start": 1.46,
+      "end": 1.5
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-4",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-8"
+      ],
+      "start": 1.6,
+      "end": 1.9
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-5",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-10"
+      ],
+      "start": 1.94,
+      "end": 1.98
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-6",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-12"
+      ],
+      "start": 2.06,
+      "end": 2.38
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-7",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-14"
+      ],
+      "start": 2.44,
+      "end": 2.6
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-8",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-16"
+      ],
+      "start": 2.66,
+      "end": 3.14
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-9",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-19"
+      ],
+      "start": 4.26,
+      "end": 4.96
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-10",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-21"
+      ],
+      "start": 5.04,
+      "end": 5.42
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-11",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-23"
+      ],
+      "start": 5.46,
+      "end": 5.98
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-12",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-26"
+      ],
+      "start": 6.78,
+      "end": 6.82
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-13",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-28"
+      ],
+      "start": 6.88,
+      "end": 7.48
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-14",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-30"
+      ],
+      "start": 7.96,
+      "end": 8.22
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-15",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-32"
+      ],
+      "start": 8.34,
+      "end": 8.8
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-16",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-35"
+      ],
+      "start": 9,
+      "end": 9.86
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-17",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-38"
+      ],
+      "start": 10.32,
+      "end": 10.8
+    },
+    {
+      "cue_id": "reader-preservation-0d88825146348a9079e425ecddbbbd2f-cue-18",
+      "token_ids": [
+        "display-text-3c25c97ff7d570002a1ba41b0b4a7719-token-40"
+      ],
+      "start": 10.88,
+      "end": 11.32
+    }
+  ]
+}

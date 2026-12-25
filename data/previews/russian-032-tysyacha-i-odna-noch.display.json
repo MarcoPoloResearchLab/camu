@@ -1,0 +1,349 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "tysyacha-i-odna-noch",
+  "storyPath": "russian/032-tysyacha-i-odna-noch.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-032-tysyacha-i-odna-noch.txt",
+    "sha256": "18f6091595cbf8923c811f3d1aeaae2cdc22e19a35e7d0066718632a349b938d"
+  },
+  "readerAuthority": {
+    "story_id": "tysyacha-i-odna-noch",
+    "package_id": "reader-preservation-02e3216de6da06bb5fc6ad01d209e025",
+    "version_id": "reader-version-fae11d7936905f75c2d1e0e80e57b43f",
+    "language": "ru",
+    "text_id": "display-text-54ad2f90577ecb297f669261d6821ce8"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-54ad2f90577ecb297f669261d6821ce8-paragraph-1",
+      "start": 0,
+      "end": 118
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "В",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "давние",
+      "start": 2,
+      "end": 8
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "времена",
+      "start": 9,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "жил",
+      "start": 17,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "царь",
+      "start": 21,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "Шахрияр",
+      "start": 26,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-12",
+      "order": 12,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "Он",
+      "start": 35,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "был",
+      "start": 38,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "могущественным",
+      "start": 42,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "правителем",
+      "start": 57,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-21",
+      "order": 21,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 67,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "но",
+      "start": 69,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "после",
+      "start": 72,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "горькой",
+      "start": 78,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 85,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "обиды",
+      "start": 86,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "сердце",
+      "start": 92,
+      "end": 98
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 98,
+      "end": 99
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "его",
+      "start": 99,
+      "end": 102
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 102,
+      "end": 103
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "стало",
+      "start": 103,
+      "end": 108
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": " ",
+      "start": 108,
+      "end": 109
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-37",
+      "order": 37,
+      "kind": "word",
+      "value": "жестоким",
+      "start": 109,
+      "end": 117
+    },
+    {
+      "token_id": "display-text-54ad2f90577ecb297f669261d6821ce8-token-38",
+      "order": 38,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 117,
+      "end": 118
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-54ad2f90577ecb297f669261d6821ce8-paragraph-1",
+      "start": 0,
+      "end": 118,
+      "lines": [
+        "В давние времена жил царь Шахрияр. Он был могущественным правителем, но после горькой обиды сердце его стало жестоким."
+      ],
+      "text": "В давние времена жил царь Шахрияр. Он был могущественным правителем, но после горькой обиды сердце его стало жестоким."
+    }
+  ],
+  "plainText": "В давние времена жил царь Шахрияр. Он был могущественным правителем, но после горькой обиды сердце его стало жестоким.",
+  "plainTextSha256": "18f6091595cbf8923c811f3d1aeaae2cdc22e19a35e7d0066718632a349b938d",
+  "wordCount": 18,
+  "characterCount": 118,
+  "sha256": "3d7a172474559dc6df54017461267b00b08260bd7392add3a840936bf4bd0222"
+}

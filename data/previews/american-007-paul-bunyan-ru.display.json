@@ -1,0 +1,277 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "beyb-bolshoy-goluboy-byk",
+  "storyPath": "american/007-paul-bunyan-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/american-007-paul-bunyan-ru.txt",
+    "sha256": "350e16c6c1db171483d2bc8f9455e134b4c99e04d1dd0b7d564055f6ba26b2f4"
+  },
+  "readerAuthority": {
+    "story_id": "beyb-bolshoy-goluboy-byk",
+    "package_id": "reader-preservation-ee40e0b2a505691539965654c9e8b630",
+    "version_id": "reader-version-2c0a4d16af5578e67d7f1153fddbe1c2",
+    "language": "ru",
+    "text_id": "display-text-6268797e08e3744a957bbf461464b87b"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-6268797e08e3744a957bbf461464b87b-paragraph-1",
+      "start": 0,
+      "end": 86
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Большой",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "голубой",
+      "start": 8,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 15,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "бык",
+      "start": 16,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "Бейб",
+      "start": 20,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 24,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "был",
+      "start": 25,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "для",
+      "start": 29,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "Пола",
+      "start": 33,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "Баньяна",
+      "start": 38,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "и",
+      "start": 46,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "главным",
+      "start": 48,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "богатством",
+      "start": 56,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-22",
+      "order": 22,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 67,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "и",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "главной",
+      "start": 70,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "заботой",
+      "start": 78,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-6268797e08e3744a957bbf461464b87b-token-29",
+      "order": 29,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 85,
+      "end": 86
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-6268797e08e3744a957bbf461464b87b-paragraph-1",
+      "start": 0,
+      "end": 86,
+      "lines": [
+        "Большой голубой бык Бейб был для Пола Баньяна и главным богатством, и главной заботой."
+      ],
+      "text": "Большой голубой бык Бейб был для Пола Баньяна и главным богатством, и главной заботой."
+    }
+  ],
+  "plainText": "Большой голубой бык Бейб был для Пола Баньяна и главным богатством, и главной заботой.",
+  "plainTextSha256": "350e16c6c1db171483d2bc8f9455e134b4c99e04d1dd0b7d564055f6ba26b2f4",
+  "wordCount": 14,
+  "characterCount": 86,
+  "sha256": "b945ac7cd3b4a9d7cd3f8fc95bd4dad3646bfa1ab8f8225f9e61c494af18cab4"
+}

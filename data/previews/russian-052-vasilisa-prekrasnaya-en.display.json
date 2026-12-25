@@ -1,0 +1,317 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "vasilisa-prekrasnaya-en",
+  "storyPath": "russian/052-vasilisa-prekrasnaya-en.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-052-vasilisa-prekrasnaya-en.txt",
+    "sha256": "c72c7482af1b2a40d950f970f31bdd2c8e28536776dc32b0e71edf153ef9228f"
+  },
+  "readerAuthority": {
+    "story_id": "vasilisa-prekrasnaya-en",
+    "package_id": "reader-preservation-31fb62d18010a82390654349eaf0e4c4",
+    "version_id": "reader-version-7f9c7d4619f0fb85b357270cc76e846a",
+    "language": "en",
+    "text_id": "display-text-44a381885622e67e852c060ce4e533bf"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-44a381885622e67e852c060ce4e533bf-paragraph-1",
+      "start": 0,
+      "end": 94
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "In",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "a",
+      "start": 3,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "certain",
+      "start": 5,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "kingdom",
+      "start": 13,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "there",
+      "start": 21,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "lived",
+      "start": 27,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "a",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "merchant",
+      "start": 35,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-16",
+      "order": 16,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 44,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "He",
+      "start": 45,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "had",
+      "start": 48,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 51,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "one",
+      "start": 52,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "only",
+      "start": 56,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "daughter",
+      "start": 61,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-27",
+      "order": 27,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "Vasilisa",
+      "start": 71,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 79,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "the",
+      "start": 80,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 83,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "Beautiful",
+      "start": 84,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-44a381885622e67e852c060ce4e533bf-token-34",
+      "order": 34,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 93,
+      "end": 94
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-44a381885622e67e852c060ce4e533bf-paragraph-1",
+      "start": 0,
+      "end": 94,
+      "lines": [
+        "In a certain kingdom there lived a merchant. He had one only daughter, Vasilisa the Beautiful."
+      ],
+      "text": "In a certain kingdom there lived a merchant. He had one only daughter, Vasilisa the Beautiful."
+    }
+  ],
+  "plainText": "In a certain kingdom there lived a merchant. He had one only daughter, Vasilisa the Beautiful.",
+  "plainTextSha256": "c72c7482af1b2a40d950f970f31bdd2c8e28536776dc32b0e71edf153ef9228f",
+  "wordCount": 16,
+  "characterCount": 94,
+  "sha256": "18900f431b26ecdfd8db4209e18d824a1936de69a1345e36018d4ec45321e9b4"
+}
