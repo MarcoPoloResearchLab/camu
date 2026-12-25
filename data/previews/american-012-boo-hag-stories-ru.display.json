@@ -1,0 +1,381 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "obychay-vedm-sredi-rabov",
+  "storyPath": "american/012-boo-hag-stories-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/american-012-boo-hag-stories-ru.txt",
+    "sha256": "f9ad8acfa86ecb1626cf441eaa201df3f9bb2814715819b53034f886a6606fcf"
+  },
+  "readerAuthority": {
+    "story_id": "obychay-vedm-sredi-rabov",
+    "package_id": "reader-preservation-adfd31c281899ca82e15a93b0b4664c0",
+    "version_id": "reader-version-713946c823e8e6756dc3fde8e16a7a25",
+    "language": "ru",
+    "text_id": "display-text-6e5c8f1b414d614669e4481753b4e072"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-6e5c8f1b414d614669e4481753b4e072-paragraph-1",
+      "start": 0,
+      "end": 140
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Среди",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "порабощенных",
+      "start": 6,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "людей",
+      "start": 19,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 24,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "ведьмами",
+      "start": 25,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "считали",
+      "start": 34,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "тех",
+      "start": 42,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-12",
+      "order": 12,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 46,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "кто",
+      "start": 47,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "работал",
+      "start": 51,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 58,
+      "end": 59
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "рядом",
+      "start": 59,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 64,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "с",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "ними",
+      "start": 67,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "каждый",
+      "start": 72,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 78,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "день",
+      "start": 79,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-27",
+      "order": 27,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 83,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "Их",
+      "start": 85,
+      "end": 87
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 87,
+      "end": 88
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "называли",
+      "start": 88,
+      "end": 96
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 96,
+      "end": 97
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "старыми",
+      "start": 97,
+      "end": 104
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 104,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "ведьмами",
+      "start": 105,
+      "end": 113
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": " ",
+      "start": 113,
+      "end": 114
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-37",
+      "order": 37,
+      "kind": "word",
+      "value": "или",
+      "start": 114,
+      "end": 117
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-38",
+      "order": 38,
+      "kind": "space",
+      "value": " ",
+      "start": 117,
+      "end": 118
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-39",
+      "order": 39,
+      "kind": "word",
+      "value": "блуждающими",
+      "start": 118,
+      "end": 129
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-40",
+      "order": 40,
+      "kind": "space",
+      "value": " ",
+      "start": 129,
+      "end": 130
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-41",
+      "order": 41,
+      "kind": "word",
+      "value": "огоньками",
+      "start": 130,
+      "end": 139
+    },
+    {
+      "token_id": "display-text-6e5c8f1b414d614669e4481753b4e072-token-42",
+      "order": 42,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 139,
+      "end": 140
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-6e5c8f1b414d614669e4481753b4e072-paragraph-1",
+      "start": 0,
+      "end": 140,
+      "lines": [
+        "Среди порабощенных людей ведьмами считали тех, кто работал рядом с ними каждый день. Их называли старыми ведьмами или блуждающими огоньками."
+      ],
+      "text": "Среди порабощенных людей ведьмами считали тех, кто работал рядом с ними каждый день. Их называли старыми ведьмами или блуждающими огоньками."
+    }
+  ],
+  "plainText": "Среди порабощенных людей ведьмами считали тех, кто работал рядом с ними каждый день. Их называли старыми ведьмами или блуждающими огоньками.",
+  "plainTextSha256": "f9ad8acfa86ecb1626cf441eaa201df3f9bb2814715819b53034f886a6606fcf",
+  "wordCount": 20,
+  "characterCount": 140,
+  "sha256": "54ed5dc7d724a77d1e977b21d547656cd95ade57f53a2af36268ea47dd2f8bf4"
+}

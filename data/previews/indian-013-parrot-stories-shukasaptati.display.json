@@ -1,0 +1,493 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "parrot-stories-shukasaptati",
+  "storyPath": "indian/013-parrot-stories-shukasaptati.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/indian-013-parrot-stories-shukasaptati.txt",
+    "sha256": "34ed0f23e9ee64113b90e8a1536751f342a9549ede4e2d8c57333a09a9ed497f"
+  },
+  "readerAuthority": {
+    "story_id": "parrot-stories-shukasaptati",
+    "package_id": "reader-preservation-40fc282a69e80dbe2620ce637b2ab06e",
+    "version_id": "reader-version-1b65c2dced4815aa179fdc493a9afbae",
+    "language": "en",
+    "text_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-1",
+      "start": 0,
+      "end": 20
+    },
+    {
+      "paragraph_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-2",
+      "start": 22,
+      "end": 34
+    },
+    {
+      "paragraph_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-3",
+      "start": 36,
+      "end": 73
+    },
+    {
+      "paragraph_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-4",
+      "start": 75,
+      "end": 81
+    },
+    {
+      "paragraph_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-5",
+      "start": 83,
+      "end": 146
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "THE",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 3,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "ENCHANTED",
+      "start": 4,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 13,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "PARROT",
+      "start": 14,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 20,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "SUKA",
+      "start": 22,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "SAPTATI",
+      "start": 27,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 34,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "Homage",
+      "start": 36,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "to",
+      "start": 43,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "Sarada",
+      "start": 46,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-16",
+      "order": 16,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 52,
+      "end": 53
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 53,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "the",
+      "start": 54,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "abode",
+      "start": 58,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "of",
+      "start": 64,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "Divine",
+      "start": 67,
+      "end": 73
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 73,
+      "end": 75
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "Wisdom",
+      "start": 75,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 81,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "There",
+      "start": 83,
+      "end": 88
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 88,
+      "end": 89
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "is",
+      "start": 89,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "a",
+      "start": 92,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 93,
+      "end": 94
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "city",
+      "start": 94,
+      "end": 98
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 98,
+      "end": 99
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "called",
+      "start": 99,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 105,
+      "end": 106
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "Chandrapura",
+      "start": 106,
+      "end": 117
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-39",
+      "order": 39,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 117,
+      "end": 118
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-40",
+      "order": 40,
+      "kind": "space",
+      "value": " ",
+      "start": 118,
+      "end": 119
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-41",
+      "order": 41,
+      "kind": "word",
+      "value": "whose",
+      "start": 119,
+      "end": 124
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-42",
+      "order": 42,
+      "kind": "space",
+      "value": " ",
+      "start": 124,
+      "end": 125
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-43",
+      "order": 43,
+      "kind": "word",
+      "value": "king",
+      "start": 125,
+      "end": 129
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-44",
+      "order": 44,
+      "kind": "space",
+      "value": " ",
+      "start": 129,
+      "end": 130
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-45",
+      "order": 45,
+      "kind": "word",
+      "value": "was",
+      "start": 130,
+      "end": 133
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-46",
+      "order": 46,
+      "kind": "space",
+      "value": " ",
+      "start": 133,
+      "end": 134
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-47",
+      "order": 47,
+      "kind": "word",
+      "value": "Vikramasena",
+      "start": 134,
+      "end": 145
+    },
+    {
+      "token_id": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-token-48",
+      "order": 48,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 145,
+      "end": 146
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-1",
+      "start": 0,
+      "end": 20,
+      "lines": [
+        "THE ENCHANTED PARROT"
+      ],
+      "text": "THE ENCHANTED PARROT"
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-2",
+      "start": 22,
+      "end": 34,
+      "lines": [
+        "SUKA SAPTATI"
+      ],
+      "text": "SUKA SAPTATI"
+    },
+    {
+      "index": 2,
+      "type": "paragraph",
+      "paragraphId": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-3",
+      "start": 36,
+      "end": 73,
+      "lines": [
+        "Homage to Sarada, the abode of Divine"
+      ],
+      "text": "Homage to Sarada, the abode of Divine"
+    },
+    {
+      "index": 3,
+      "type": "paragraph",
+      "paragraphId": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-4",
+      "start": 75,
+      "end": 81,
+      "lines": [
+        "Wisdom"
+      ],
+      "text": "Wisdom"
+    },
+    {
+      "index": 4,
+      "type": "paragraph",
+      "paragraphId": "display-text-b70ce46877c1daf212cb6fc3f4279aa8-paragraph-5",
+      "start": 83,
+      "end": 146,
+      "lines": [
+        "There is a city called Chandrapura, whose king was Vikramasena."
+      ],
+      "text": "There is a city called Chandrapura, whose king was Vikramasena."
+    }
+  ],
+  "plainText": "THE ENCHANTED PARROT\n\nSUKA SAPTATI\n\nHomage to Sarada, the abode of Divine\n\nWisdom\n\nThere is a city called Chandrapura, whose king was Vikramasena.",
+  "plainTextSha256": "34ed0f23e9ee64113b90e8a1536751f342a9549ede4e2d8c57333a09a9ed497f",
+  "wordCount": 23,
+  "characterCount": 146,
+  "sha256": "54a23dd1019ccfe4ecc6ee33c9eec6661dd9c2540940b3d8e89ed9dade0f53d2"
+}

@@ -1,0 +1,389 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "vazuza-i-volga",
+  "storyPath": "russian/069-vazuza-i-volga.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-069-vazuza-i-volga.txt",
+    "sha256": "4711dd4450edbbc7120fee762e7334c05f7769839525c1a2af7f43fcf2ff93bc"
+  },
+  "readerAuthority": {
+    "story_id": "vazuza-i-volga",
+    "package_id": "reader-preservation-60eacf0dbe7e58eb0e2caeb1efd383fb",
+    "version_id": "reader-version-eac6badf6a4ca3109748e1ca40ca0408",
+    "language": "ru",
+    "text_id": "display-text-83fa8a33046664c59b4f670212269833"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-83fa8a33046664c59b4f670212269833-paragraph-1",
+      "start": 0,
+      "end": 111
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Давно",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "это",
+      "start": 6,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "было",
+      "start": 10,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-6",
+      "order": 6,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-7",
+      "order": 7,
+      "kind": "space",
+      "value": " ",
+      "start": 15,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-8",
+      "order": 8,
+      "kind": "word",
+      "value": "Спорили",
+      "start": 16,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "две",
+      "start": 24,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "реки",
+      "start": 28,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-13",
+      "order": 13,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "Вазуза",
+      "start": 34,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 40,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "и",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "Волга",
+      "start": 43,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-20",
+      "order": 20,
+      "kind": "punctuation",
+      "value": ":",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "кто",
+      "start": 50,
+      "end": 53
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 53,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "из",
+      "start": 54,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "них",
+      "start": 57,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "умнее",
+      "start": 61,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-29",
+      "order": 29,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 67,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "кто",
+      "start": 68,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "сильнее",
+      "start": 72,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-34",
+      "order": 34,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 79,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 80,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "кому",
+      "start": 81,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 85,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "больший",
+      "start": 86,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 93,
+      "end": 94
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "почёт",
+      "start": 94,
+      "end": 99
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 99,
+      "end": 100
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "полагается",
+      "start": 100,
+      "end": 110
+    },
+    {
+      "token_id": "display-text-83fa8a33046664c59b4f670212269833-token-43",
+      "order": 43,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 110,
+      "end": 111
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-83fa8a33046664c59b4f670212269833-paragraph-1",
+      "start": 0,
+      "end": 111,
+      "lines": [
+        "Давно это было. Спорили две реки, Вазуза и Волга: кто из них умнее, кто сильнее, кому больший почёт полагается."
+      ],
+      "text": "Давно это было. Спорили две реки, Вазуза и Волга: кто из них умнее, кто сильнее, кому больший почёт полагается."
+    }
+  ],
+  "plainText": "Давно это было. Спорили две реки, Вазуза и Волга: кто из них умнее, кто сильнее, кому больший почёт полагается.",
+  "plainTextSha256": "4711dd4450edbbc7120fee762e7334c05f7769839525c1a2af7f43fcf2ff93bc",
+  "wordCount": 19,
+  "characterCount": 111,
+  "sha256": "981ba16e6a955bb2899cdbc5daf28311076899c3bb5596af28154689273f3974"
+}

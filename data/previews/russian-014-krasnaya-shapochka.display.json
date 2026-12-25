@@ -1,0 +1,421 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "krasnaya-shapochka",
+  "storyPath": "russian/014-krasnaya-shapochka.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-014-krasnaya-shapochka.txt",
+    "sha256": "615f6a528c8d1cdbf7992b7b5b2cee7358b1045b9ea839878a0f94b36945693f"
+  },
+  "readerAuthority": {
+    "story_id": "krasnaya-shapochka",
+    "package_id": "reader-preservation-47dafcbaf0c60a27f13a1b5c82694f29",
+    "version_id": "reader-version-0bd885fdfbc058fe3143b6296b6413ad",
+    "language": "ru",
+    "text_id": "display-text-c935eeb37738993c10642ab5fd287c26"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-c935eeb37738993c10642ab5fd287c26-paragraph-1",
+      "start": 0,
+      "end": 137
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Жила",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-2",
+      "order": 2,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "была",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "маленькая",
+      "start": 10,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "девочка",
+      "start": 20,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-8",
+      "order": 8,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "Мать",
+      "start": 29,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "любила",
+      "start": 34,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 40,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "ее",
+      "start": 41,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "без",
+      "start": 44,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "памяти",
+      "start": 48,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-19",
+      "order": 19,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 54,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "а",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "бабушка",
+      "start": 58,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "еще",
+      "start": 66,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "больше",
+      "start": 70,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-28",
+      "order": 28,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 76,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "Ко",
+      "start": 78,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 80,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "дню",
+      "start": 81,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "рождения",
+      "start": 85,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 93,
+      "end": 94
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "внучки",
+      "start": 94,
+      "end": 100
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 100,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "подарила",
+      "start": 101,
+      "end": 109
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 109,
+      "end": 110
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "ей",
+      "start": 110,
+      "end": 112
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 112,
+      "end": 113
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "бабушка",
+      "start": 113,
+      "end": 120
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 120,
+      "end": 121
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "красную",
+      "start": 121,
+      "end": 128
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-45",
+      "order": 45,
+      "kind": "space",
+      "value": " ",
+      "start": 128,
+      "end": 129
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-46",
+      "order": 46,
+      "kind": "word",
+      "value": "шапочку",
+      "start": 129,
+      "end": 136
+    },
+    {
+      "token_id": "display-text-c935eeb37738993c10642ab5fd287c26-token-47",
+      "order": 47,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 136,
+      "end": 137
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-c935eeb37738993c10642ab5fd287c26-paragraph-1",
+      "start": 0,
+      "end": 137,
+      "lines": [
+        "Жила-была маленькая девочка. Мать любила ее без памяти, а бабушка еще больше. Ко дню рождения внучки подарила ей бабушка красную шапочку."
+      ],
+      "text": "Жила-была маленькая девочка. Мать любила ее без памяти, а бабушка еще больше. Ко дню рождения внучки подарила ей бабушка красную шапочку."
+    }
+  ],
+  "plainText": "Жила-была маленькая девочка. Мать любила ее без памяти, а бабушка еще больше. Ко дню рождения внучки подарила ей бабушка красную шапочку.",
+  "plainTextSha256": "615f6a528c8d1cdbf7992b7b5b2cee7358b1045b9ea839878a0f94b36945693f",
+  "wordCount": 22,
+  "characterCount": 137,
+  "sha256": "563dc0e3f1705abbe3393c08fe549e834839c53c9944e339fd7fc1c98ba4226c"
+}

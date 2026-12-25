@@ -1,0 +1,357 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "tri-porosenka",
+  "storyPath": "russian/031-tri-porosenka.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-031-tri-porosenka.txt",
+    "sha256": "fc0344f55953c52c0c3f8b0f371018e64a1b97d4edd5e2c8b60752f98018e4f2"
+  },
+  "readerAuthority": {
+    "story_id": "tri-porosenka",
+    "package_id": "reader-preservation-df563027d4fce9cf7c5939db0b32c535",
+    "version_id": "reader-version-152842dafc8ae4b3662208855b19f816",
+    "language": "ru",
+    "text_id": "display-text-6373a49052b36b05ba4a02602f275c17"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-6373a49052b36b05ba4a02602f275c17-paragraph-1",
+      "start": 0,
+      "end": 124
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Жили",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-2",
+      "order": 2,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "были",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "на",
+      "start": 10,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "свете",
+      "start": 13,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "три",
+      "start": 19,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "поросенка",
+      "start": 23,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-12",
+      "order": 12,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "Три",
+      "start": 34,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "брата",
+      "start": 38,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-17",
+      "order": 17,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 44,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "Все",
+      "start": 45,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "одинакового",
+      "start": 49,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "роста",
+      "start": 61,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-24",
+      "order": 24,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 67,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "кругленькие",
+      "start": 68,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-27",
+      "order": 27,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 79,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 80,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "розовые",
+      "start": 81,
+      "end": 88
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-30",
+      "order": 30,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 88,
+      "end": 89
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 89,
+      "end": 90
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "с",
+      "start": 90,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "одинаковыми",
+      "start": 92,
+      "end": 103
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 103,
+      "end": 104
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "веселыми",
+      "start": 104,
+      "end": 112
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 112,
+      "end": 113
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "хвостиками",
+      "start": 113,
+      "end": 123
+    },
+    {
+      "token_id": "display-text-6373a49052b36b05ba4a02602f275c17-token-39",
+      "order": 39,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 123,
+      "end": 124
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-6373a49052b36b05ba4a02602f275c17-paragraph-1",
+      "start": 0,
+      "end": 124,
+      "lines": [
+        "Жили-были на свете три поросенка. Три брата. Все одинакового роста, кругленькие, розовые, с одинаковыми веселыми хвостиками."
+      ],
+      "text": "Жили-были на свете три поросенка. Три брата. Все одинакового роста, кругленькие, розовые, с одинаковыми веселыми хвостиками."
+    }
+  ],
+  "plainText": "Жили-были на свете три поросенка. Три брата. Все одинакового роста, кругленькие, розовые, с одинаковыми веселыми хвостиками.",
+  "plainTextSha256": "fc0344f55953c52c0c3f8b0f371018e64a1b97d4edd5e2c8b60752f98018e4f2",
+  "wordCount": 17,
+  "characterCount": 124,
+  "sha256": "5d26e48e79e98ba393b19aebb7790f550f6d720ac118d2ac2b0413260b7bf472"
+}

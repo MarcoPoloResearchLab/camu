@@ -1,0 +1,405 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "jack-and-the-beanstalk",
+  "storyPath": "extra/017-jack-and-the-beanstalk.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/extra-017-jack-and-the-beanstalk.txt",
+    "sha256": "dd6dadde1f370ce33220cb365d44ba253227dd046e6aad5934ce9c9b07fb4319"
+  },
+  "readerAuthority": {
+    "story_id": "jack-and-the-beanstalk",
+    "package_id": "reader-preservation-b085a7229d99ac9ca462175aa461c18c",
+    "version_id": "reader-version-beb629efb7ee9174e87d0cfae3b2a24b",
+    "language": "en",
+    "text_id": "display-text-2e4539a3daa36bd0da5c57505177b63b"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-paragraph-1",
+      "start": 0,
+      "end": 100
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "There",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "was",
+      "start": 6,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "once",
+      "start": 10,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "upon",
+      "start": 15,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "a",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 21,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "time",
+      "start": 22,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "a",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "poor",
+      "start": 29,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "widow",
+      "start": 34,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 39,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "who",
+      "start": 40,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "had",
+      "start": 44,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "an",
+      "start": 48,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "only",
+      "start": 51,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "son",
+      "start": 56,
+      "end": 59
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 59,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "named",
+      "start": 60,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "Jack",
+      "start": 66,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-32",
+      "order": 32,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "and",
+      "start": 72,
+      "end": 75
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 75,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "a",
+      "start": 76,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "cow",
+      "start": 78,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 81,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "named",
+      "start": 82,
+      "end": 87
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 87,
+      "end": 88
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "Milky",
+      "start": 88,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-43",
+      "order": 43,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 93,
+      "end": 94
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "white",
+      "start": 94,
+      "end": 99
+    },
+    {
+      "token_id": "display-text-2e4539a3daa36bd0da5c57505177b63b-token-45",
+      "order": 45,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 99,
+      "end": 100
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-2e4539a3daa36bd0da5c57505177b63b-paragraph-1",
+      "start": 0,
+      "end": 100,
+      "lines": [
+        "There was once upon a time a poor widow who had an only son named Jack, and a cow named Milky-white."
+      ],
+      "text": "There was once upon a time a poor widow who had an only son named Jack, and a cow named Milky-white."
+    }
+  ],
+  "plainText": "There was once upon a time a poor widow who had an only son named Jack, and a cow named Milky-white.",
+  "plainTextSha256": "dd6dadde1f370ce33220cb365d44ba253227dd046e6aad5934ce9c9b07fb4319",
+  "wordCount": 22,
+  "characterCount": 100,
+  "sha256": "513ad1e68ab9084957fab679376b285af95163bb780877aa40b6e6070778b943"
+}

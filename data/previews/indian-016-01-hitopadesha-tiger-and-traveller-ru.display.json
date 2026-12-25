@@ -1,0 +1,389 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "hitopadesha-tiger-and-traveller-ru",
+  "storyPath": "indian/016-01-hitopadesha-tiger-and-traveller-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/indian-016-01-hitopadesha-tiger-and-traveller-ru.txt",
+    "sha256": "d9592819989c2c2d2101d6e6c17e002c3942891fcb37e786757f84b89b7564cd"
+  },
+  "readerAuthority": {
+    "story_id": "hitopadesha-tiger-and-traveller-ru",
+    "package_id": "reader-preservation-83e9da11082e76a89cd95ce2ad91f311",
+    "version_id": "reader-version-d9a7660a2d802afd032b8337b20ec7b8",
+    "language": "ru",
+    "text_id": "display-text-4682c6f5f8c45a5ba98981195818b753"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-4682c6f5f8c45a5ba98981195818b753-paragraph-1",
+      "start": 0,
+      "end": 46
+    },
+    {
+      "paragraph_id": "display-text-4682c6f5f8c45a5ba98981195818b753-paragraph-2",
+      "start": 48,
+      "end": 111
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Пятнистошей",
+      "start": 0,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-2",
+      "order": 2,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-3",
+      "order": 3,
+      "kind": "space",
+      "value": " ",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-4",
+      "order": 4,
+      "kind": "word",
+      "value": "царь",
+      "start": 13,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-5",
+      "order": 5,
+      "kind": "space",
+      "value": " ",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-6",
+      "order": 6,
+      "kind": "word",
+      "value": "голубей",
+      "start": 18,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-7",
+      "order": 7,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "начал",
+      "start": 27,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "свой",
+      "start": 33,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "рассказ",
+      "start": 38,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-14",
+      "order": 14,
+      "kind": "punctuation",
+      "value": ":",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 46,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-16",
+      "order": 16,
+      "kind": "punctuation",
+      "value": "—",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "Однажды",
+      "start": 50,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "я",
+      "start": 58,
+      "end": 59
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 59,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "клевал",
+      "start": 60,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "что",
+      "start": 67,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-25",
+      "order": 25,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "то",
+      "start": 71,
+      "end": 73
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 73,
+      "end": 74
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "в",
+      "start": 74,
+      "end": 75
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 75,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "лесу",
+      "start": 76,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 80,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "Декана",
+      "start": 81,
+      "end": 87
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 87,
+      "end": 88
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "и",
+      "start": 88,
+      "end": 89
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 89,
+      "end": 90
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "увидел",
+      "start": 90,
+      "end": 96
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 96,
+      "end": 97
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "старого",
+      "start": 97,
+      "end": 104
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 104,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "тигра",
+      "start": 105,
+      "end": 110
+    },
+    {
+      "token_id": "display-text-4682c6f5f8c45a5ba98981195818b753-token-41",
+      "order": 41,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 110,
+      "end": 111
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-4682c6f5f8c45a5ba98981195818b753-paragraph-1",
+      "start": 0,
+      "end": 46,
+      "lines": [
+        "Пятнистошей, царь голубей, начал свой рассказ:"
+      ],
+      "text": "Пятнистошей, царь голубей, начал свой рассказ:"
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "display-text-4682c6f5f8c45a5ba98981195818b753-paragraph-2",
+      "start": 48,
+      "end": 111,
+      "lines": [
+        "— Однажды я клевал что-то в лесу Декана и увидел старого тигра."
+      ],
+      "text": "— Однажды я клевал что-то в лесу Декана и увидел старого тигра."
+    }
+  ],
+  "plainText": "Пятнистошей, царь голубей, начал свой рассказ:\n\n— Однажды я клевал что-то в лесу Декана и увидел старого тигра.",
+  "plainTextSha256": "d9592819989c2c2d2101d6e6c17e002c3942891fcb37e786757f84b89b7564cd",
+  "wordCount": 18,
+  "characterCount": 111,
+  "sha256": "0b765f2bf4855d1643d97800428ca57638f57d8491a6b4ccd3d593a1a41617d7"
+}

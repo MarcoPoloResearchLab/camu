@@ -1,0 +1,453 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "anansi-i-korzina-s-ryboy",
+  "storyPath": "american/005-anansi-aunt-nancy-stories-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/american-005-anansi-aunt-nancy-stories-ru.txt",
+    "sha256": "f48e1a741bf27c75a78f0f49c2fcdae455527ae664780a05e473cf4e92a5330b"
+  },
+  "readerAuthority": {
+    "story_id": "anansi-i-korzina-s-ryboy",
+    "package_id": "reader-preservation-ae00c8ae95c8d025d756f79fb08b5a09",
+    "version_id": "reader-version-e350dc2cebb66e6c88d3c975f4cffad4",
+    "language": "ru",
+    "text_id": "display-text-20eaa62143016569b1c412d076793a8e"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-20eaa62143016569b1c412d076793a8e-paragraph-1",
+      "start": 0,
+      "end": 144
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Однажды",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "настало",
+      "start": 8,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 15,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "голодное",
+      "start": 16,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 24,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "время",
+      "start": 25,
+      "end": 30
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-8",
+      "order": 8,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 30,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "Ананси",
+      "start": 32,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "не",
+      "start": 39,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "мог",
+      "start": 42,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "найти",
+      "start": 46,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 51,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "себе",
+      "start": 52,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "ничего",
+      "start": 57,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "поесть",
+      "start": 64,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-23",
+      "order": 23,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "Тогда",
+      "start": 72,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "он",
+      "start": 78,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 80,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "взял",
+      "start": 81,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 85,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "ручную",
+      "start": 86,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 92,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "корзину",
+      "start": 93,
+      "end": 100
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-34",
+      "order": 34,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 100,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 101,
+      "end": 102
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "большой",
+      "start": 102,
+      "end": 109
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 109,
+      "end": 110
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "горшок",
+      "start": 110,
+      "end": 116
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 116,
+      "end": 117
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "и",
+      "start": 117,
+      "end": 118
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 118,
+      "end": 119
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "пошёл",
+      "start": 119,
+      "end": 124
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 124,
+      "end": 125
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "к",
+      "start": 125,
+      "end": 126
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-45",
+      "order": 45,
+      "kind": "space",
+      "value": " ",
+      "start": 126,
+      "end": 127
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-46",
+      "order": 46,
+      "kind": "word",
+      "value": "морю",
+      "start": 127,
+      "end": 131
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-47",
+      "order": 47,
+      "kind": "space",
+      "value": " ",
+      "start": 131,
+      "end": 132
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-48",
+      "order": 48,
+      "kind": "word",
+      "value": "ловить",
+      "start": 132,
+      "end": 138
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-49",
+      "order": 49,
+      "kind": "space",
+      "value": " ",
+      "start": 138,
+      "end": 139
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-50",
+      "order": 50,
+      "kind": "word",
+      "value": "рыбу",
+      "start": 139,
+      "end": 143
+    },
+    {
+      "token_id": "display-text-20eaa62143016569b1c412d076793a8e-token-51",
+      "order": 51,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 143,
+      "end": 144
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-20eaa62143016569b1c412d076793a8e-paragraph-1",
+      "start": 0,
+      "end": 144,
+      "lines": [
+        "Однажды настало голодное время. Ананси не мог найти себе ничего поесть. Тогда он взял ручную корзину, большой горшок и пошёл к морю ловить рыбу."
+      ],
+      "text": "Однажды настало голодное время. Ананси не мог найти себе ничего поесть. Тогда он взял ручную корзину, большой горшок и пошёл к морю ловить рыбу."
+    }
+  ],
+  "plainText": "Однажды настало голодное время. Ананси не мог найти себе ничего поесть. Тогда он взял ручную корзину, большой горшок и пошёл к морю ловить рыбу.",
+  "plainTextSha256": "f48e1a741bf27c75a78f0f49c2fcdae455527ae664780a05e473cf4e92a5330b",
+  "wordCount": 24,
+  "characterCount": 144,
+  "sha256": "89acf6f4bedb1d96abca6b1e9953e2db57706f7eb9101775209c24f8e9fb9e50"
+}
