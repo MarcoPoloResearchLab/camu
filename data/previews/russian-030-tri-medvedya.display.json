@@ -1,0 +1,469 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "tri-medvedya",
+  "storyPath": "russian/030-tri-medvedya.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-030-tri-medvedya.txt",
+    "sha256": "47611001f20896a7fd680b00e305273cab9b204078205d9a51e1a17b0a1704c8"
+  },
+  "readerAuthority": {
+    "story_id": "tri-medvedya",
+    "package_id": "reader-preservation-63c8ca8b0fef0aacdb7a444d94791597",
+    "version_id": "reader-version-0ec68c32a82b40c9f31e6834d40bc8d9",
+    "language": "ru",
+    "text_id": "display-text-37e03ea143a79b6b327f756e57627f5f"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-37e03ea143a79b6b327f756e57627f5f-paragraph-1",
+      "start": 0,
+      "end": 123
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Одна",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "девочка",
+      "start": 5,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "ушла",
+      "start": 13,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "из",
+      "start": 18,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "дома",
+      "start": 21,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "в",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "лес",
+      "start": 28,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-14",
+      "order": 14,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "В",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "лесу",
+      "start": 35,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 39,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "она",
+      "start": 40,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "заблудилась",
+      "start": 44,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "и",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "стала",
+      "start": 58,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "искать",
+      "start": 64,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "дорогу",
+      "start": 71,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "домой",
+      "start": 78,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-33",
+      "order": 33,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 83,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "да",
+      "start": 85,
+      "end": 87
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": " ",
+      "start": 87,
+      "end": 88
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-37",
+      "order": 37,
+      "kind": "word",
+      "value": "не",
+      "start": 88,
+      "end": 90
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-38",
+      "order": 38,
+      "kind": "space",
+      "value": " ",
+      "start": 90,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-39",
+      "order": 39,
+      "kind": "word",
+      "value": "нашла",
+      "start": 91,
+      "end": 96
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-40",
+      "order": 40,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 96,
+      "end": 97
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 97,
+      "end": 98
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "а",
+      "start": 98,
+      "end": 99
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 99,
+      "end": 100
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "пришла",
+      "start": 100,
+      "end": 106
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-45",
+      "order": 45,
+      "kind": "space",
+      "value": " ",
+      "start": 106,
+      "end": 107
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-46",
+      "order": 46,
+      "kind": "word",
+      "value": "в",
+      "start": 107,
+      "end": 108
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-47",
+      "order": 47,
+      "kind": "space",
+      "value": " ",
+      "start": 108,
+      "end": 109
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-48",
+      "order": 48,
+      "kind": "word",
+      "value": "лесу",
+      "start": 109,
+      "end": 113
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-49",
+      "order": 49,
+      "kind": "space",
+      "value": " ",
+      "start": 113,
+      "end": 114
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-50",
+      "order": 50,
+      "kind": "word",
+      "value": "к",
+      "start": 114,
+      "end": 115
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-51",
+      "order": 51,
+      "kind": "space",
+      "value": " ",
+      "start": 115,
+      "end": 116
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-52",
+      "order": 52,
+      "kind": "word",
+      "value": "домику",
+      "start": 116,
+      "end": 122
+    },
+    {
+      "token_id": "display-text-37e03ea143a79b6b327f756e57627f5f-token-53",
+      "order": 53,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 122,
+      "end": 123
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-37e03ea143a79b6b327f756e57627f5f-paragraph-1",
+      "start": 0,
+      "end": 123,
+      "lines": [
+        "Одна девочка ушла из дома в лес. В лесу она заблудилась и стала искать дорогу домой, да не нашла, а пришла в лесу к домику."
+      ],
+      "text": "Одна девочка ушла из дома в лес. В лесу она заблудилась и стала искать дорогу домой, да не нашла, а пришла в лесу к домику."
+    }
+  ],
+  "plainText": "Одна девочка ушла из дома в лес. В лесу она заблудилась и стала искать дорогу домой, да не нашла, а пришла в лесу к домику.",
+  "plainTextSha256": "47611001f20896a7fd680b00e305273cab9b204078205d9a51e1a17b0a1704c8",
+  "wordCount": 25,
+  "characterCount": 123,
+  "sha256": "64fb09fddefbc5be044994b45f0ff8b3d15a0368d609196ebd9c1bf5cd9fb7be"
+}

@@ -1,0 +1,365 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "hitopadesha-prince-and-merchant-wife-ru",
+  "storyPath": "indian/016-04-hitopadesha-prince-and-merchant-wife-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/indian-016-04-hitopadesha-prince-and-merchant-wife-ru.txt",
+    "sha256": "388ebeccd30f109491aae1463ae9d3cc3e992cf87b9c8bea74eb0944951bec4d"
+  },
+  "readerAuthority": {
+    "story_id": "hitopadesha-prince-and-merchant-wife-ru",
+    "package_id": "reader-preservation-e1d74ce3054f2c70f616960d9505f2b4",
+    "version_id": "reader-version-936652a0f113675129100c8aee980ec0",
+    "language": "ru",
+    "text_id": "display-text-8326ad40bedc24318aaf55195da97624"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-8326ad40bedc24318aaf55195da97624-paragraph-1",
+      "start": 0,
+      "end": 120
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "В",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "стране",
+      "start": 2,
+      "end": 8
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "Канаудж",
+      "start": 9,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "жил",
+      "start": 17,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "царь",
+      "start": 21,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "по",
+      "start": 26,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "имени",
+      "start": 29,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "Вирасена",
+      "start": 35,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-16",
+      "order": 16,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 44,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "и",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 46,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "он",
+      "start": 47,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "поставил",
+      "start": 50,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 58,
+      "end": 59
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "своего",
+      "start": 59,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "сына",
+      "start": 66,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "наместником",
+      "start": 71,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 82,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "в",
+      "start": 83,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "городе",
+      "start": 85,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-33",
+      "order": 33,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 92,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "который",
+      "start": 93,
+      "end": 100
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": " ",
+      "start": 100,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-37",
+      "order": 37,
+      "kind": "word",
+      "value": "назывался",
+      "start": 101,
+      "end": 110
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-38",
+      "order": 38,
+      "kind": "space",
+      "value": " ",
+      "start": 110,
+      "end": 111
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-39",
+      "order": 39,
+      "kind": "word",
+      "value": "Вирапура",
+      "start": 111,
+      "end": 119
+    },
+    {
+      "token_id": "display-text-8326ad40bedc24318aaf55195da97624-token-40",
+      "order": 40,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 119,
+      "end": 120
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-8326ad40bedc24318aaf55195da97624-paragraph-1",
+      "start": 0,
+      "end": 120,
+      "lines": [
+        "В стране Канаудж жил царь по имени Вирасена, и он поставил своего сына наместником в городе, который назывался Вирапура."
+      ],
+      "text": "В стране Канаудж жил царь по имени Вирасена, и он поставил своего сына наместником в городе, который назывался Вирапура."
+    }
+  ],
+  "plainText": "В стране Канаудж жил царь по имени Вирасена, и он поставил своего сына наместником в городе, который назывался Вирапура.",
+  "plainTextSha256": "388ebeccd30f109491aae1463ae9d3cc3e992cf87b9c8bea74eb0944951bec4d",
+  "wordCount": 19,
+  "characterCount": 120,
+  "sha256": "7502039950eb8307434b740e7710454997fb03108c18ede202fae56682d5078f"
+}

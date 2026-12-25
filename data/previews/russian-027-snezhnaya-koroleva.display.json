@@ -1,0 +1,517 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "snezhnaya-koroleva",
+  "storyPath": "russian/027-snezhnaya-koroleva.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-027-snezhnaya-koroleva.txt",
+    "sha256": "03d546dc775e7c6bd5c3e4a15ca02803a76524d2672769b6f988047749d5d044"
+  },
+  "readerAuthority": {
+    "story_id": "snezhnaya-koroleva",
+    "package_id": "reader-preservation-04b2ba5af00a0c0f29551bd3f66d96eb",
+    "version_id": "reader-version-41f5ac70038955c648bcba8a1d161220",
+    "language": "ru",
+    "text_id": "display-text-517fb9fc01c9c95f3db34ba023013f11"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-paragraph-1",
+      "start": 0,
+      "end": 40
+    },
+    {
+      "paragraph_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-paragraph-2",
+      "start": 42,
+      "end": 56
+    },
+    {
+      "paragraph_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-paragraph-3",
+      "start": 58,
+      "end": 79
+    },
+    {
+      "paragraph_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-paragraph-4",
+      "start": 81,
+      "end": 157
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Ганс",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "Христиан",
+      "start": 5,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 13,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "Андерсен",
+      "start": 14,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-6",
+      "order": 6,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-7",
+      "order": 7,
+      "kind": "space",
+      "value": " ",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-8",
+      "order": 8,
+      "kind": "word",
+      "value": "Снежная",
+      "start": 24,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "королева",
+      "start": 32,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 40,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "Рассказ",
+      "start": 42,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "первый",
+      "start": 50,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 56,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "ЗЕРКАЛО",
+      "start": 58,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "И",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 67,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "ЕГО",
+      "start": 68,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "ОСКОЛКИ",
+      "start": 72,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": "\n\n",
+      "start": 79,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "Ну",
+      "start": 81,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-25",
+      "order": 25,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 83,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "начнем",
+      "start": 85,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-28",
+      "order": 28,
+      "kind": "punctuation",
+      "value": "!",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 92,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "Дойдя",
+      "start": 93,
+      "end": 98
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 98,
+      "end": 99
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "до",
+      "start": 99,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 101,
+      "end": 102
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "конца",
+      "start": 102,
+      "end": 107
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 107,
+      "end": 108
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "нашей",
+      "start": 108,
+      "end": 113
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 113,
+      "end": 114
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "истории",
+      "start": 114,
+      "end": 121
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-39",
+      "order": 39,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 121,
+      "end": 122
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-40",
+      "order": 40,
+      "kind": "space",
+      "value": " ",
+      "start": 122,
+      "end": 123
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-41",
+      "order": 41,
+      "kind": "word",
+      "value": "мы",
+      "start": 123,
+      "end": 125
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-42",
+      "order": 42,
+      "kind": "space",
+      "value": " ",
+      "start": 125,
+      "end": 126
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-43",
+      "order": 43,
+      "kind": "word",
+      "value": "будем",
+      "start": 126,
+      "end": 131
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-44",
+      "order": 44,
+      "kind": "space",
+      "value": " ",
+      "start": 131,
+      "end": 132
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-45",
+      "order": 45,
+      "kind": "word",
+      "value": "знать",
+      "start": 132,
+      "end": 137
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-46",
+      "order": 46,
+      "kind": "space",
+      "value": " ",
+      "start": 137,
+      "end": 138
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-47",
+      "order": 47,
+      "kind": "word",
+      "value": "больше",
+      "start": 138,
+      "end": 144
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-48",
+      "order": 48,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 144,
+      "end": 145
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-49",
+      "order": 49,
+      "kind": "space",
+      "value": " ",
+      "start": 145,
+      "end": 146
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-50",
+      "order": 50,
+      "kind": "word",
+      "value": "чем",
+      "start": 146,
+      "end": 149
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-51",
+      "order": 51,
+      "kind": "space",
+      "value": " ",
+      "start": 149,
+      "end": 150
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-52",
+      "order": 52,
+      "kind": "word",
+      "value": "теперь",
+      "start": 150,
+      "end": 156
+    },
+    {
+      "token_id": "display-text-517fb9fc01c9c95f3db34ba023013f11-token-53",
+      "order": 53,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 156,
+      "end": 157
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-517fb9fc01c9c95f3db34ba023013f11-paragraph-1",
+      "start": 0,
+      "end": 40,
+      "lines": [
+        "Ганс Христиан Андерсен. Снежная королева"
+      ],
+      "text": "Ганс Христиан Андерсен. Снежная королева"
+    },
+    {
+      "index": 1,
+      "type": "paragraph",
+      "paragraphId": "display-text-517fb9fc01c9c95f3db34ba023013f11-paragraph-2",
+      "start": 42,
+      "end": 56,
+      "lines": [
+        "Рассказ первый"
+      ],
+      "text": "Рассказ первый"
+    },
+    {
+      "index": 2,
+      "type": "paragraph",
+      "paragraphId": "display-text-517fb9fc01c9c95f3db34ba023013f11-paragraph-3",
+      "start": 58,
+      "end": 79,
+      "lines": [
+        "ЗЕРКАЛО И ЕГО ОСКОЛКИ"
+      ],
+      "text": "ЗЕРКАЛО И ЕГО ОСКОЛКИ"
+    },
+    {
+      "index": 3,
+      "type": "paragraph",
+      "paragraphId": "display-text-517fb9fc01c9c95f3db34ba023013f11-paragraph-4",
+      "start": 81,
+      "end": 157,
+      "lines": [
+        "Ну, начнем! Дойдя до конца нашей истории, мы будем знать больше, чем теперь."
+      ],
+      "text": "Ну, начнем! Дойдя до конца нашей истории, мы будем знать больше, чем теперь."
+    }
+  ],
+  "plainText": "Ганс Христиан Андерсен. Снежная королева\n\nРассказ первый\n\nЗЕРКАЛО И ЕГО ОСКОЛКИ\n\nНу, начнем! Дойдя до конца нашей истории, мы будем знать больше, чем теперь.",
+  "plainTextSha256": "03d546dc775e7c6bd5c3e4a15ca02803a76524d2672769b6f988047749d5d044",
+  "wordCount": 24,
+  "characterCount": 157,
+  "sha256": "dfa2d85c41cc6c316b21255687c3daea39e96a8984de63691198f56ad78a8ddf"
+}

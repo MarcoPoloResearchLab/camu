@@ -1,0 +1,317 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "dzhon-genri",
+  "storyPath": "american/008-john-henry-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/american-008-john-henry-ru.txt",
+    "sha256": "9802cde119ec04c0071e81183252e61c661ca174c92182f748531eb9e89c4049"
+  },
+  "readerAuthority": {
+    "story_id": "dzhon-genri",
+    "package_id": "reader-preservation-60ac7a459dcc7238835c145b6792c61a",
+    "version_id": "reader-version-4a422f9306447e419d89decfe5c360b4",
+    "language": "ru",
+    "text_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-paragraph-1",
+      "start": 0,
+      "end": 103
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Давным",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-2",
+      "order": 2,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "давно",
+      "start": 7,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-4",
+      "order": 4,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-5",
+      "order": 5,
+      "kind": "space",
+      "value": " ",
+      "start": 13,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-6",
+      "order": 6,
+      "kind": "word",
+      "value": "когда",
+      "start": 14,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-7",
+      "order": 7,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-8",
+      "order": 8,
+      "kind": "word",
+      "value": "по",
+      "start": 20,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "всей",
+      "start": 23,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "Америке",
+      "start": 28,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 35,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "прокладывали",
+      "start": 36,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "железные",
+      "start": 49,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "дороги",
+      "start": 58,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-19",
+      "order": 19,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 64,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "жил",
+      "start": 66,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-22",
+      "order": 22,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "был",
+      "start": 70,
+      "end": 73
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 73,
+      "end": 74
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "богатырь",
+      "start": 74,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 82,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "по",
+      "start": 83,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 85,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "имени",
+      "start": 86,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "Джон",
+      "start": 92,
+      "end": 96
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 96,
+      "end": 97
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "Генри",
+      "start": 97,
+      "end": 102
+    },
+    {
+      "token_id": "display-text-6e6a915abbff67cf54889a08c7eddfe2-token-34",
+      "order": 34,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 102,
+      "end": 103
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-6e6a915abbff67cf54889a08c7eddfe2-paragraph-1",
+      "start": 0,
+      "end": 103,
+      "lines": [
+        "Давным-давно, когда по всей Америке прокладывали железные дороги, жил-был богатырь по имени Джон Генри."
+      ],
+      "text": "Давным-давно, когда по всей Америке прокладывали железные дороги, жил-был богатырь по имени Джон Генри."
+    }
+  ],
+  "plainText": "Давным-давно, когда по всей Америке прокладывали железные дороги, жил-был богатырь по имени Джон Генри.",
+  "plainTextSha256": "9802cde119ec04c0071e81183252e61c661ca174c92182f748531eb9e89c4049",
+  "wordCount": 16,
+  "characterCount": 103,
+  "sha256": "ffb8706779d034895c2d57933b33ae4d50988f680cc340f66c57741ac550ff98"
+}

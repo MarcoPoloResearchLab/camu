@@ -1,0 +1,349 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "baba-yaga-en",
+  "storyPath": "russian/051-baba-yaga-en.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-051-baba-yaga-en.txt",
+    "sha256": "71cd92f693ac72bb64b1ac95f7174d972a780b2e934edd0b8444e49b261d96e2"
+  },
+  "readerAuthority": {
+    "story_id": "baba-yaga-en",
+    "package_id": "reader-preservation-7b256cbfca88ed2e5e5fbdab31b02393",
+    "version_id": "reader-version-1f5695f17e1a09c7f22bd2c258db97bd",
+    "language": "en",
+    "text_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-paragraph-1",
+      "start": 0,
+      "end": 96
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "There",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "once",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "lived",
+      "start": 11,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "a",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "man",
+      "start": 19,
+      "end": 22
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "with",
+      "start": 23,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "his",
+      "start": 28,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "daughter",
+      "start": 32,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-16",
+      "order": 16,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 40,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "His",
+      "start": 42,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "first",
+      "start": 46,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 51,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "wife",
+      "start": 52,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "had",
+      "start": 57,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "died",
+      "start": 61,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-27",
+      "order": 27,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "and",
+      "start": 67,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "he",
+      "start": 71,
+      "end": 73
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 73,
+      "end": 74
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "married",
+      "start": 74,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 81,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "another",
+      "start": 82,
+      "end": 89
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": " ",
+      "start": 89,
+      "end": 90
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-37",
+      "order": 37,
+      "kind": "word",
+      "value": "woman",
+      "start": 90,
+      "end": 95
+    },
+    {
+      "token_id": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-token-38",
+      "order": 38,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 95,
+      "end": 96
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-8bc492d7a4b90e5974b0931c5d02aea9-paragraph-1",
+      "start": 0,
+      "end": 96,
+      "lines": [
+        "There once lived a man with his daughter. His first wife had died, and he married another woman."
+      ],
+      "text": "There once lived a man with his daughter. His first wife had died, and he married another woman."
+    }
+  ],
+  "plainText": "There once lived a man with his daughter. His first wife had died, and he married another woman.",
+  "plainTextSha256": "71cd92f693ac72bb64b1ac95f7174d972a780b2e934edd0b8444e49b261d96e2",
+  "wordCount": 18,
+  "characterCount": 96,
+  "sha256": "dc5ae6fbf9f8944d5f9bc6e740517ca36df0b57897ab2e0a2559b6ce9b83e2d7"
+}

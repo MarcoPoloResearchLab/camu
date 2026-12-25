@@ -1,0 +1,381 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "skazka-o-serebryanom-blyudechke-i-nalivnom-yablochke",
+  "storyPath": "russian/078-skazka-o-serebryanom-blyudechke-i-nalivnom-yablochke.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-078-skazka-o-serebryanom-blyudechke-i-nalivnom-yablochke.txt",
+    "sha256": "6bcdf9ff132d334b150d87de0caa67394963258d3294f0e724ab439c02c93de5"
+  },
+  "readerAuthority": {
+    "story_id": "skazka-o-serebryanom-blyudechke-i-nalivnom-yablochke",
+    "package_id": "reader-preservation-55e9601b2c84f0bbc1410ec0b0587ba7",
+    "version_id": "reader-version-dd7ddb3c115024e0b928f27ebac00ea7",
+    "language": "ru",
+    "text_id": "display-text-3b0b8f6a277ce7027387f999c75fc577"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-paragraph-1",
+      "start": 0,
+      "end": 103
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Жил",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 3,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "мужик",
+      "start": 4,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "с",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "женой",
+      "start": 12,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-8",
+      "order": 8,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "и",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "было",
+      "start": 21,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "у",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "них",
+      "start": 28,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "три",
+      "start": 32,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 35,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "дочери",
+      "start": 36,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-21",
+      "order": 21,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "Две",
+      "start": 44,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "старшие",
+      "start": 48,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "любили",
+      "start": 56,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 62,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "наряды",
+      "start": 63,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-30",
+      "order": 30,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 70,
+      "end": 71
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "а",
+      "start": 71,
+      "end": 72
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 72,
+      "end": 73
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "младшая",
+      "start": 73,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-35",
+      "order": 35,
+      "kind": "space",
+      "value": " ",
+      "start": 80,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-36",
+      "order": 36,
+      "kind": "word",
+      "value": "была",
+      "start": 81,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 85,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "тихая",
+      "start": 86,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-39",
+      "order": 39,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-40",
+      "order": 40,
+      "kind": "space",
+      "value": " ",
+      "start": 92,
+      "end": 93
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-41",
+      "order": 41,
+      "kind": "word",
+      "value": "работящая",
+      "start": 93,
+      "end": 102
+    },
+    {
+      "token_id": "display-text-3b0b8f6a277ce7027387f999c75fc577-token-42",
+      "order": 42,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 102,
+      "end": 103
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-3b0b8f6a277ce7027387f999c75fc577-paragraph-1",
+      "start": 0,
+      "end": 103,
+      "lines": [
+        "Жил мужик с женой, и было у них три дочери. Две старшие любили наряды, а младшая была тихая, работящая."
+      ],
+      "text": "Жил мужик с женой, и было у них три дочери. Две старшие любили наряды, а младшая была тихая, работящая."
+    }
+  ],
+  "plainText": "Жил мужик с женой, и было у них три дочери. Две старшие любили наряды, а младшая была тихая, работящая.",
+  "plainTextSha256": "6bcdf9ff132d334b150d87de0caa67394963258d3294f0e724ab439c02c93de5",
+  "wordCount": 19,
+  "characterCount": 103,
+  "sha256": "3e774506906dcf3dd81ecd4ffc9a4fbe86b9c9e99cd13d82b32603b971741728"
+}

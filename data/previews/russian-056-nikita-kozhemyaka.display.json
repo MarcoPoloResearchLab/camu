@@ -1,0 +1,333 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "nikita-kozhemyaka",
+  "storyPath": "russian/056-nikita-kozhemyaka.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-056-nikita-kozhemyaka.txt",
+    "sha256": "30c812407566fd7a2836fa220ae76736d48ea77a9c9cf8a8fb4feebaf5739ac3"
+  },
+  "readerAuthority": {
+    "story_id": "nikita-kozhemyaka",
+    "package_id": "reader-preservation-50154712edb34ff77e8eff27f0bc7c57",
+    "version_id": "reader-version-49d4ec6367ce8a139d38ee641e0b4d96",
+    "language": "ru",
+    "text_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-paragraph-1",
+      "start": 0,
+      "end": 107
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Около",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "Киева",
+      "start": 6,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "завёлся",
+      "start": 12,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "страшный",
+      "start": 20,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "Змей",
+      "start": 29,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-10",
+      "order": 10,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "Брал",
+      "start": 35,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 39,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "он",
+      "start": 40,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "с",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 44,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "народа",
+      "start": 45,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 51,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "тяжёлую",
+      "start": 52,
+      "end": 59
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 59,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "дань",
+      "start": 60,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-23",
+      "order": 23,
+      "kind": "punctuation",
+      "value": ":",
+      "start": 64,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "из",
+      "start": 66,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "каждого",
+      "start": 69,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 76,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "двора",
+      "start": 77,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 82,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "требовал",
+      "start": 83,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "красную",
+      "start": 92,
+      "end": 99
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 99,
+      "end": 100
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "девицу",
+      "start": 100,
+      "end": 106
+    },
+    {
+      "token_id": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-token-36",
+      "order": 36,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 106,
+      "end": 107
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-5a13412047c2446b87ccfc6b9ebffcb8-paragraph-1",
+      "start": 0,
+      "end": 107,
+      "lines": [
+        "Около Киева завёлся страшный Змей. Брал он с народа тяжёлую дань: из каждого двора требовал красную девицу."
+      ],
+      "text": "Около Киева завёлся страшный Змей. Брал он с народа тяжёлую дань: из каждого двора требовал красную девицу."
+    }
+  ],
+  "plainText": "Около Киева завёлся страшный Змей. Брал он с народа тяжёлую дань: из каждого двора требовал красную девицу.",
+  "plainTextSha256": "30c812407566fd7a2836fa220ae76736d48ea77a9c9cf8a8fb4feebaf5739ac3",
+  "wordCount": 17,
+  "characterCount": 107,
+  "sha256": "41701d6563af8317435e121683bf4cb1c45df33b38923559d660e0c7aefce5e2"
+}

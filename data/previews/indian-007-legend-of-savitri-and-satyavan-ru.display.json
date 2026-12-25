@@ -1,0 +1,477 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "legend-of-savitri-and-satyavan-ru",
+  "storyPath": "indian/007-legend-of-savitri-and-satyavan-ru.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/indian-007-legend-of-savitri-and-satyavan-ru.txt",
+    "sha256": "34cc9f5571c2e37e494d25b50fe497d55b3d691756088795763e18aefcce379d"
+  },
+  "readerAuthority": {
+    "story_id": "legend-of-savitri-and-satyavan-ru",
+    "package_id": "reader-preservation-a03946d079e14294b1f0a6100695ec66",
+    "version_id": "reader-version-45ca417a9512f36570fb61d5d73473ff",
+    "language": "ru",
+    "text_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-paragraph-1",
+      "start": 0,
+      "end": 160
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Давным",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-2",
+      "order": 2,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "давно",
+      "start": 7,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "народом",
+      "start": 13,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "Мадва",
+      "start": 21,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "правил",
+      "start": 27,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "великий",
+      "start": 34,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "царь",
+      "start": 42,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 46,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "по",
+      "start": 47,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "имени",
+      "start": 50,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 55,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "Ашвапати",
+      "start": 56,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-20",
+      "order": 20,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 64,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "что",
+      "start": 66,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 69,
+      "end": 70
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "значит",
+      "start": 70,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 76,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "Владыка",
+      "start": 77,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "коней",
+      "start": 85,
+      "end": 90
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-29",
+      "order": 29,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 90,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 91,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "Подданные",
+      "start": 92,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 101,
+      "end": 102
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "любили",
+      "start": 102,
+      "end": 108
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 108,
+      "end": 109
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "его",
+      "start": 109,
+      "end": 112
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-36",
+      "order": 36,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 112,
+      "end": 113
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 113,
+      "end": 114
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "слава",
+      "start": 114,
+      "end": 119
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 119,
+      "end": 120
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "его",
+      "start": 120,
+      "end": 123
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 123,
+      "end": 124
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "была",
+      "start": 124,
+      "end": 128
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 128,
+      "end": 129
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "велика",
+      "start": 129,
+      "end": 135
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-45",
+      "order": 45,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 135,
+      "end": 136
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-46",
+      "order": 46,
+      "kind": "space",
+      "value": " ",
+      "start": 136,
+      "end": 137
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-47",
+      "order": 47,
+      "kind": "word",
+      "value": "а",
+      "start": 137,
+      "end": 138
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-48",
+      "order": 48,
+      "kind": "space",
+      "value": " ",
+      "start": 138,
+      "end": 139
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-49",
+      "order": 49,
+      "kind": "word",
+      "value": "богатства",
+      "start": 139,
+      "end": 148
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-50",
+      "order": 50,
+      "kind": "space",
+      "value": " ",
+      "start": 148,
+      "end": 149
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-51",
+      "order": 51,
+      "kind": "punctuation",
+      "value": "—",
+      "start": 149,
+      "end": 150
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-52",
+      "order": 52,
+      "kind": "space",
+      "value": " ",
+      "start": 150,
+      "end": 151
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-53",
+      "order": 53,
+      "kind": "word",
+      "value": "несметны",
+      "start": 151,
+      "end": 159
+    },
+    {
+      "token_id": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-token-54",
+      "order": 54,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 159,
+      "end": 160
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-0f38f9f9f2889b98418a29fd5f9e4ff9-paragraph-1",
+      "start": 0,
+      "end": 160,
+      "lines": [
+        "Давным-давно народом Мадва правил великий царь по имени Ашвапати, что значит Владыка коней. Подданные любили его, слава его была велика, а богатства — несметны."
+      ],
+      "text": "Давным-давно народом Мадва правил великий царь по имени Ашвапати, что значит Владыка коней. Подданные любили его, слава его была велика, а богатства — несметны."
+    }
+  ],
+  "plainText": "Давным-давно народом Мадва правил великий царь по имени Ашвапати, что значит Владыка коней. Подданные любили его, слава его была велика, а богатства — несметны.",
+  "plainTextSha256": "34cc9f5571c2e37e494d25b50fe497d55b3d691756088795763e18aefcce379d",
+  "wordCount": 24,
+  "characterCount": 160,
+  "sha256": "42c04453c3d11af253ee77e077824597b20dacdd31e56c9cb26e2a05532b4bd6"
+}

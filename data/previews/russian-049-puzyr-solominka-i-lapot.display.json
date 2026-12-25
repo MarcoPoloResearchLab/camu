@@ -1,0 +1,397 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "puzyr-solominka-i-lapot",
+  "storyPath": "russian/049-puzyr-solominka-i-lapot.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-049-puzyr-solominka-i-lapot.txt",
+    "sha256": "907df63a9efac6829c604dbf9d7d7f727330ab3002735f33b91d5655d08909a0"
+  },
+  "readerAuthority": {
+    "story_id": "puzyr-solominka-i-lapot",
+    "package_id": "reader-preservation-bc2ac76d63c6f637e01ae7c580a5c5da",
+    "version_id": "reader-version-0af86deb3b10ef337277a8f0ccd9d609",
+    "language": "ru",
+    "text_id": "display-text-ea92d6681a51ca9967318617a12b7bbd"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-paragraph-1",
+      "start": 0,
+      "end": 117
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Жили",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-2",
+      "order": 2,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "были",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "пузырь",
+      "start": 10,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-6",
+      "order": 6,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-7",
+      "order": 7,
+      "kind": "space",
+      "value": " ",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-8",
+      "order": 8,
+      "kind": "word",
+      "value": "соломинка",
+      "start": 18,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "и",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 29,
+      "end": 30
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "лапоть",
+      "start": 30,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-13",
+      "order": 13,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "Надумали",
+      "start": 38,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 46,
+      "end": 47
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "они",
+      "start": 47,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "в",
+      "start": 51,
+      "end": 52
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 52,
+      "end": 53
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "лес",
+      "start": 53,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "идти",
+      "start": 57,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 61,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-25",
+      "order": 25,
+      "kind": "punctuation",
+      "value": "—",
+      "start": 62,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "дров",
+      "start": 64,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "нарубить",
+      "start": 69,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-30",
+      "order": 30,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 78,
+      "end": 79
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "хворосту",
+      "start": 79,
+      "end": 87
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 87,
+      "end": 88
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "набрать",
+      "start": 88,
+      "end": 95
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-35",
+      "order": 35,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 95,
+      "end": 96
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": " ",
+      "start": 96,
+      "end": 97
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-37",
+      "order": 37,
+      "kind": "word",
+      "value": "печь",
+      "start": 97,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-38",
+      "order": 38,
+      "kind": "space",
+      "value": " ",
+      "start": 101,
+      "end": 102
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-39",
+      "order": 39,
+      "kind": "word",
+      "value": "на",
+      "start": 102,
+      "end": 104
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-40",
+      "order": 40,
+      "kind": "space",
+      "value": " ",
+      "start": 104,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-41",
+      "order": 41,
+      "kind": "word",
+      "value": "зиму",
+      "start": 105,
+      "end": 109
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-42",
+      "order": 42,
+      "kind": "space",
+      "value": " ",
+      "start": 109,
+      "end": 110
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-43",
+      "order": 43,
+      "kind": "word",
+      "value": "топить",
+      "start": 110,
+      "end": 116
+    },
+    {
+      "token_id": "display-text-ea92d6681a51ca9967318617a12b7bbd-token-44",
+      "order": 44,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 116,
+      "end": 117
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-ea92d6681a51ca9967318617a12b7bbd-paragraph-1",
+      "start": 0,
+      "end": 117,
+      "lines": [
+        "Жили-были пузырь, соломинка и лапоть. Надумали они в лес идти — дров нарубить, хворосту набрать, печь на зиму топить."
+      ],
+      "text": "Жили-были пузырь, соломинка и лапоть. Надумали они в лес идти — дров нарубить, хворосту набрать, печь на зиму топить."
+    }
+  ],
+  "plainText": "Жили-были пузырь, соломинка и лапоть. Надумали они в лес идти — дров нарубить, хворосту набрать, печь на зиму топить.",
+  "plainTextSha256": "907df63a9efac6829c604dbf9d7d7f727330ab3002735f33b91d5655d08909a0",
+  "wordCount": 19,
+  "characterCount": 117,
+  "sha256": "d011354856ea9faaaca707b58b7e0b5f6939d8ad5d3df3d67792951aa1d235f3"
+}

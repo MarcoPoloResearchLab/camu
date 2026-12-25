@@ -1,0 +1,501 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "bremenskie-muzykanty",
+  "storyPath": "russian/003-bremenskie-muzykanty.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-003-bremenskie-muzykanty.txt",
+    "sha256": "e173ea7c7e5c276d1ecfd6d0bb1a2080b869f674cc236296f1fa752ab836d9ee"
+  },
+  "readerAuthority": {
+    "story_id": "bremenskie-muzykanty",
+    "package_id": "reader-preservation-6c759848943cf1257961931a22e3c5be",
+    "version_id": "reader-version-46168ba00f78b49b991efe83fd5adfa1",
+    "language": "ru",
+    "text_id": "display-text-1710168679d225dda20eac604e5711cd"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-1710168679d225dda20eac604e5711cd-paragraph-1",
+      "start": 0,
+      "end": 152
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "У",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "хозяина",
+      "start": 2,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "был",
+      "start": 10,
+      "end": 13
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 13,
+      "end": 14
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "осёл",
+      "start": 14,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-8",
+      "order": 8,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "который",
+      "start": 20,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "целый",
+      "start": 28,
+      "end": 33
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "век",
+      "start": 34,
+      "end": 37
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "таскал",
+      "start": 38,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 44,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "мешки",
+      "start": 45,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "на",
+      "start": 51,
+      "end": 53
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 53,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "мельницу",
+      "start": 54,
+      "end": 62
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-23",
+      "order": 23,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 62,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "а",
+      "start": 64,
+      "end": 65
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 65,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "к",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 67,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "старости",
+      "start": 68,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 76,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "силы",
+      "start": 77,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 81,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "его",
+      "start": 82,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 85,
+      "end": 86
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "ослабевали",
+      "start": 86,
+      "end": 96
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-36",
+      "order": 36,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 96,
+      "end": 97
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-37",
+      "order": 37,
+      "kind": "space",
+      "value": " ",
+      "start": 97,
+      "end": 98
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-38",
+      "order": 38,
+      "kind": "word",
+      "value": "так",
+      "start": 98,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 101,
+      "end": 102
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "что",
+      "start": 102,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 105,
+      "end": 106
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "он",
+      "start": 106,
+      "end": 108
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 108,
+      "end": 109
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "с",
+      "start": 109,
+      "end": 110
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-45",
+      "order": 45,
+      "kind": "space",
+      "value": " ",
+      "start": 110,
+      "end": 111
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-46",
+      "order": 46,
+      "kind": "word",
+      "value": "каждым",
+      "start": 111,
+      "end": 117
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-47",
+      "order": 47,
+      "kind": "space",
+      "value": " ",
+      "start": 117,
+      "end": 118
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-48",
+      "order": 48,
+      "kind": "word",
+      "value": "днём",
+      "start": 118,
+      "end": 122
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-49",
+      "order": 49,
+      "kind": "space",
+      "value": " ",
+      "start": 122,
+      "end": 123
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-50",
+      "order": 50,
+      "kind": "word",
+      "value": "становился",
+      "start": 123,
+      "end": 133
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-51",
+      "order": 51,
+      "kind": "space",
+      "value": " ",
+      "start": 133,
+      "end": 134
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-52",
+      "order": 52,
+      "kind": "word",
+      "value": "негоднее",
+      "start": 134,
+      "end": 142
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-53",
+      "order": 53,
+      "kind": "space",
+      "value": " ",
+      "start": 142,
+      "end": 143
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-54",
+      "order": 54,
+      "kind": "word",
+      "value": "к",
+      "start": 143,
+      "end": 144
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-55",
+      "order": 55,
+      "kind": "space",
+      "value": " ",
+      "start": 144,
+      "end": 145
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-56",
+      "order": 56,
+      "kind": "word",
+      "value": "работе",
+      "start": 145,
+      "end": 151
+    },
+    {
+      "token_id": "display-text-1710168679d225dda20eac604e5711cd-token-57",
+      "order": 57,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 151,
+      "end": 152
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-1710168679d225dda20eac604e5711cd-paragraph-1",
+      "start": 0,
+      "end": 152,
+      "lines": [
+        "У хозяина был осёл, который целый век таскал мешки на мельницу, а к старости силы его ослабевали, так что он с каждым днём становился негоднее к работе."
+      ],
+      "text": "У хозяина был осёл, который целый век таскал мешки на мельницу, а к старости силы его ослабевали, так что он с каждым днём становился негоднее к работе."
+    }
+  ],
+  "plainText": "У хозяина был осёл, который целый век таскал мешки на мельницу, а к старости силы его ослабевали, так что он с каждым днём становился негоднее к работе.",
+  "plainTextSha256": "e173ea7c7e5c276d1ecfd6d0bb1a2080b869f674cc236296f1fa752ab836d9ee",
+  "wordCount": 27,
+  "characterCount": 152,
+  "sha256": "5ee0f717ec3efa6c696d29fffc82e21c53b08d295c5b048def0126d43d9ef4ea"
+}

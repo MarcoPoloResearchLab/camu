@@ -1,0 +1,325 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "snegurushka-i-lisa-en",
+  "storyPath": "russian/046-snegurushka-i-lisa-en.md",
+  "language": "en",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-046-snegurushka-i-lisa-en.txt",
+    "sha256": "916f91117318279b1587ed63fec723a1ba3a4853b496422932ff8dbd2c504328"
+  },
+  "readerAuthority": {
+    "story_id": "snegurushka-i-lisa-en",
+    "package_id": "reader-preservation-32268986bfcd2dfd6baf0ee454c145a3",
+    "version_id": "reader-version-89b08fff61feb6ebd4e25d34ba048f95",
+    "language": "en",
+    "text_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-paragraph-1",
+      "start": 0,
+      "end": 93
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "There",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "once",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "lived",
+      "start": 11,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "an",
+      "start": 17,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "old",
+      "start": 20,
+      "end": 23
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "man",
+      "start": 24,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "and",
+      "start": 28,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "an",
+      "start": 32,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "old",
+      "start": 35,
+      "end": 38
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "woman",
+      "start": 39,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-20",
+      "order": 20,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 44,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "and",
+      "start": 46,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "they",
+      "start": 50,
+      "end": 54
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-25",
+      "order": 25,
+      "kind": "space",
+      "value": " ",
+      "start": 54,
+      "end": 55
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-26",
+      "order": 26,
+      "kind": "word",
+      "value": "had",
+      "start": 55,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-27",
+      "order": 27,
+      "kind": "space",
+      "value": " ",
+      "start": 58,
+      "end": 59
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-28",
+      "order": 28,
+      "kind": "word",
+      "value": "a",
+      "start": 59,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "granddaughter",
+      "start": 61,
+      "end": 74
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-31",
+      "order": 31,
+      "kind": "space",
+      "value": " ",
+      "start": 74,
+      "end": 75
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-32",
+      "order": 32,
+      "kind": "word",
+      "value": "named",
+      "start": 75,
+      "end": 80
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-33",
+      "order": 33,
+      "kind": "space",
+      "value": " ",
+      "start": 80,
+      "end": 81
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-34",
+      "order": 34,
+      "kind": "word",
+      "value": "Snegurushka",
+      "start": 81,
+      "end": 92
+    },
+    {
+      "token_id": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-token-35",
+      "order": 35,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 92,
+      "end": 93
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-a236b1cd031429fafe10d2e97b5eb5bc-paragraph-1",
+      "start": 0,
+      "end": 93,
+      "lines": [
+        "There once lived an old man and an old woman, and they had a granddaughter named Snegurushka."
+      ],
+      "text": "There once lived an old man and an old woman, and they had a granddaughter named Snegurushka."
+    }
+  ],
+  "plainText": "There once lived an old man and an old woman, and they had a granddaughter named Snegurushka.",
+  "plainTextSha256": "916f91117318279b1587ed63fec723a1ba3a4853b496422932ff8dbd2c504328",
+  "wordCount": 17,
+  "characterCount": 93,
+  "sha256": "949be7ce10fb90c43bce194753db8fb85d2ac7a2506a5014b7b01bf152e1e3bb"
+}

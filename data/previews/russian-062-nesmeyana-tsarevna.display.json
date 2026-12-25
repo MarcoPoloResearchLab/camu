@@ -1,0 +1,197 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "nesmeyana-tsarevna",
+  "storyPath": "russian/062-nesmeyana-tsarevna.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-062-nesmeyana-tsarevna.txt",
+    "sha256": "26cdcb96f79fccd67a72ab00bcf41bdddc8c5323940aa0a2548f0cdcd8fd7f89"
+  },
+  "readerAuthority": {
+    "story_id": "nesmeyana-tsarevna",
+    "package_id": "reader-preservation-e34644050e157d336828393bf8a75551",
+    "version_id": "reader-version-51f341a49cb03eac0f6b7fc915153f04",
+    "language": "ru",
+    "text_id": "display-text-18b95059292883f7d682de46bae63e57"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-18b95059292883f7d682de46bae63e57-paragraph-1",
+      "start": 0,
+      "end": 58
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "В",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "царских",
+      "start": 2,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "палатах",
+      "start": 10,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-6",
+      "order": 6,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-7",
+      "order": 7,
+      "kind": "space",
+      "value": " ",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-8",
+      "order": 8,
+      "kind": "word",
+      "value": "в",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "высоком",
+      "start": 21,
+      "end": 28
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "терему",
+      "start": 29,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 35,
+      "end": 36
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "жила",
+      "start": 36,
+      "end": 40
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-15",
+      "order": 15,
+      "kind": "space",
+      "value": " ",
+      "start": 40,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-16",
+      "order": 16,
+      "kind": "word",
+      "value": "Несмеяна",
+      "start": 41,
+      "end": 49
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-17",
+      "order": 17,
+      "kind": "punctuation",
+      "value": "-",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "царевна",
+      "start": 50,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-18b95059292883f7d682de46bae63e57-token-19",
+      "order": 19,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 57,
+      "end": 58
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-18b95059292883f7d682de46bae63e57-paragraph-1",
+      "start": 0,
+      "end": 58,
+      "lines": [
+        "В царских палатах, в высоком терему жила Несмеяна-царевна."
+      ],
+      "text": "В царских палатах, в высоком терему жила Несмеяна-царевна."
+    }
+  ],
+  "plainText": "В царских палатах, в высоком терему жила Несмеяна-царевна.",
+  "plainTextSha256": "26cdcb96f79fccd67a72ab00bcf41bdddc8c5323940aa0a2548f0cdcd8fd7f89",
+  "wordCount": 9,
+  "characterCount": 58,
+  "sha256": "43c25b67a9228f2bc14bb51497345e2171babf4018540cdde8967eafdf9b70d5"
+}

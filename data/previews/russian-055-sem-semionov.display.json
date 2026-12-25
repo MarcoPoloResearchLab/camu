@@ -1,0 +1,501 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "sem-semionov",
+  "storyPath": "russian/055-sem-semionov.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-055-sem-semionov.txt",
+    "sha256": "fafdb4b2686a821bf2bdf87431aa5d8c437ed684a52490e1779d8652d8cb75e2"
+  },
+  "readerAuthority": {
+    "story_id": "sem-semionov",
+    "package_id": "reader-preservation-f3097c03bf92c10fe3ac9dfc9ca97bbd",
+    "version_id": "reader-version-509e6cca5c3cdd660672f0316abc8556",
+    "language": "ru",
+    "text_id": "display-text-d615e47a174081cc279bb2a897788a52"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-d615e47a174081cc279bb2a897788a52-paragraph-1",
+      "start": 0,
+      "end": 150
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "В",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "одной",
+      "start": 2,
+      "end": 7
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "деревне",
+      "start": 8,
+      "end": 15
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 15,
+      "end": 16
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "у",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-8",
+      "order": 8,
+      "kind": "space",
+      "value": " ",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-9",
+      "order": 9,
+      "kind": "word",
+      "value": "мужика",
+      "start": 18,
+      "end": 24
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-10",
+      "order": 10,
+      "kind": "space",
+      "value": " ",
+      "start": 24,
+      "end": 25
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-11",
+      "order": 11,
+      "kind": "word",
+      "value": "было",
+      "start": 25,
+      "end": 29
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-12",
+      "order": 12,
+      "kind": "space",
+      "value": " ",
+      "start": 29,
+      "end": 30
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-13",
+      "order": 13,
+      "kind": "word",
+      "value": "семь",
+      "start": 30,
+      "end": 34
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-14",
+      "order": 14,
+      "kind": "space",
+      "value": " ",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-15",
+      "order": 15,
+      "kind": "word",
+      "value": "сыновей",
+      "start": 35,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-16",
+      "order": 16,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-17",
+      "order": 17,
+      "kind": "space",
+      "value": " ",
+      "start": 43,
+      "end": 44
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-18",
+      "order": 18,
+      "kind": "word",
+      "value": "и",
+      "start": 44,
+      "end": 45
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-19",
+      "order": 19,
+      "kind": "space",
+      "value": " ",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-20",
+      "order": 20,
+      "kind": "word",
+      "value": "всех",
+      "start": 46,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-21",
+      "order": 21,
+      "kind": "space",
+      "value": " ",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-22",
+      "order": 22,
+      "kind": "word",
+      "value": "звали",
+      "start": 51,
+      "end": 56
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-23",
+      "order": 23,
+      "kind": "space",
+      "value": " ",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-24",
+      "order": 24,
+      "kind": "word",
+      "value": "Симеонами",
+      "start": 57,
+      "end": 66
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-25",
+      "order": 25,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 66,
+      "end": 67
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 67,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "Рослые",
+      "start": 68,
+      "end": 74
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-28",
+      "order": 28,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 74,
+      "end": 75
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-29",
+      "order": 29,
+      "kind": "space",
+      "value": " ",
+      "start": 75,
+      "end": 76
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-30",
+      "order": 30,
+      "kind": "word",
+      "value": "крепкие",
+      "start": 76,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-31",
+      "order": 31,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 83,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "один",
+      "start": 85,
+      "end": 89
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 89,
+      "end": 90
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "другого",
+      "start": 90,
+      "end": 97
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-36",
+      "order": 36,
+      "kind": "space",
+      "value": " ",
+      "start": 97,
+      "end": 98
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-37",
+      "order": 37,
+      "kind": "word",
+      "value": "лучше",
+      "start": 98,
+      "end": 103
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-38",
+      "order": 38,
+      "kind": "punctuation",
+      "value": ",",
+      "start": 103,
+      "end": 104
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-39",
+      "order": 39,
+      "kind": "space",
+      "value": " ",
+      "start": 104,
+      "end": 105
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-40",
+      "order": 40,
+      "kind": "word",
+      "value": "только",
+      "start": 105,
+      "end": 111
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-41",
+      "order": 41,
+      "kind": "space",
+      "value": " ",
+      "start": 111,
+      "end": 112
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-42",
+      "order": 42,
+      "kind": "word",
+      "value": "к",
+      "start": 112,
+      "end": 113
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-43",
+      "order": 43,
+      "kind": "space",
+      "value": " ",
+      "start": 113,
+      "end": 114
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-44",
+      "order": 44,
+      "kind": "word",
+      "value": "обычной",
+      "start": 114,
+      "end": 121
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-45",
+      "order": 45,
+      "kind": "space",
+      "value": " ",
+      "start": 121,
+      "end": 122
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-46",
+      "order": 46,
+      "kind": "word",
+      "value": "работе",
+      "start": 122,
+      "end": 128
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-47",
+      "order": 47,
+      "kind": "space",
+      "value": " ",
+      "start": 128,
+      "end": 129
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-48",
+      "order": 48,
+      "kind": "word",
+      "value": "не",
+      "start": 129,
+      "end": 131
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-49",
+      "order": 49,
+      "kind": "space",
+      "value": " ",
+      "start": 131,
+      "end": 132
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-50",
+      "order": 50,
+      "kind": "word",
+      "value": "лежала",
+      "start": 132,
+      "end": 138
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-51",
+      "order": 51,
+      "kind": "space",
+      "value": " ",
+      "start": 138,
+      "end": 139
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-52",
+      "order": 52,
+      "kind": "word",
+      "value": "у",
+      "start": 139,
+      "end": 140
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-53",
+      "order": 53,
+      "kind": "space",
+      "value": " ",
+      "start": 140,
+      "end": 141
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-54",
+      "order": 54,
+      "kind": "word",
+      "value": "них",
+      "start": 141,
+      "end": 144
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-55",
+      "order": 55,
+      "kind": "space",
+      "value": " ",
+      "start": 144,
+      "end": 145
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-56",
+      "order": 56,
+      "kind": "word",
+      "value": "душа",
+      "start": 145,
+      "end": 149
+    },
+    {
+      "token_id": "display-text-d615e47a174081cc279bb2a897788a52-token-57",
+      "order": 57,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 149,
+      "end": 150
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-d615e47a174081cc279bb2a897788a52-paragraph-1",
+      "start": 0,
+      "end": 150,
+      "lines": [
+        "В одной деревне у мужика было семь сыновей, и всех звали Симеонами. Рослые, крепкие, один другого лучше, только к обычной работе не лежала у них душа."
+      ],
+      "text": "В одной деревне у мужика было семь сыновей, и всех звали Симеонами. Рослые, крепкие, один другого лучше, только к обычной работе не лежала у них душа."
+    }
+  ],
+  "plainText": "В одной деревне у мужика было семь сыновей, и всех звали Симеонами. Рослые, крепкие, один другого лучше, только к обычной работе не лежала у них душа.",
+  "plainTextSha256": "fafdb4b2686a821bf2bdf87431aa5d8c437ed684a52490e1779d8652d8cb75e2",
+  "wordCount": 26,
+  "characterCount": 150,
+  "sha256": "7a036c8631da7cdf6ec3c8a5510a102b821857cd60c459cae42cf0286bc6db80"
+}

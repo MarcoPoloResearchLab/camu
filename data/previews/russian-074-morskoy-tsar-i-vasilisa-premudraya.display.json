@@ -1,0 +1,333 @@
+{
+  "schema": "kamu.display-text.v1",
+  "storyId": "morskoy-tsar-i-vasilisa-premudraya",
+  "storyPath": "russian/074-morskoy-tsar-i-vasilisa-premudraya.md",
+  "language": "ru",
+  "source": {
+    "kind": "public-reader-delivery",
+    "path": "data/previews/russian-074-morskoy-tsar-i-vasilisa-premudraya.txt",
+    "sha256": "31086223ae211837f7c615147aec2896df4350e8b0d28fa5573ac6800de60728"
+  },
+  "readerAuthority": {
+    "story_id": "morskoy-tsar-i-vasilisa-premudraya",
+    "package_id": "reader-preservation-3f354405b558e172e7bd55fb80d8d98e",
+    "version_id": "reader-version-37178e3458a9b55e10e2e1a0a21d7d69",
+    "language": "ru",
+    "text_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340"
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-paragraph-1",
+      "start": 0,
+      "end": 102
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-1",
+      "order": 1,
+      "kind": "word",
+      "value": "Жили",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-2",
+      "order": 2,
+      "kind": "space",
+      "value": " ",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-3",
+      "order": 3,
+      "kind": "word",
+      "value": "царь",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-4",
+      "order": 4,
+      "kind": "space",
+      "value": " ",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-5",
+      "order": 5,
+      "kind": "word",
+      "value": "с",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-6",
+      "order": 6,
+      "kind": "space",
+      "value": " ",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-7",
+      "order": 7,
+      "kind": "word",
+      "value": "царицей",
+      "start": 12,
+      "end": 19
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-8",
+      "order": 8,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-9",
+      "order": 9,
+      "kind": "space",
+      "value": " ",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-10",
+      "order": 10,
+      "kind": "word",
+      "value": "Любил",
+      "start": 21,
+      "end": 26
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-11",
+      "order": 11,
+      "kind": "space",
+      "value": " ",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-12",
+      "order": 12,
+      "kind": "word",
+      "value": "царь",
+      "start": 27,
+      "end": 31
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-13",
+      "order": 13,
+      "kind": "space",
+      "value": " ",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-14",
+      "order": 14,
+      "kind": "word",
+      "value": "охотиться",
+      "start": 32,
+      "end": 41
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-15",
+      "order": 15,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 41,
+      "end": 42
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-16",
+      "order": 16,
+      "kind": "space",
+      "value": " ",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-17",
+      "order": 17,
+      "kind": "word",
+      "value": "Однажды",
+      "start": 43,
+      "end": 50
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-18",
+      "order": 18,
+      "kind": "space",
+      "value": " ",
+      "start": 50,
+      "end": 51
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-19",
+      "order": 19,
+      "kind": "word",
+      "value": "увидел",
+      "start": 51,
+      "end": 57
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-20",
+      "order": 20,
+      "kind": "space",
+      "value": " ",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-21",
+      "order": 21,
+      "kind": "word",
+      "value": "он",
+      "start": 58,
+      "end": 60
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-22",
+      "order": 22,
+      "kind": "space",
+      "value": " ",
+      "start": 60,
+      "end": 61
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-23",
+      "order": 23,
+      "kind": "word",
+      "value": "на",
+      "start": 61,
+      "end": 63
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-24",
+      "order": 24,
+      "kind": "space",
+      "value": " ",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-25",
+      "order": 25,
+      "kind": "word",
+      "value": "дубу",
+      "start": 64,
+      "end": 68
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-26",
+      "order": 26,
+      "kind": "space",
+      "value": " ",
+      "start": 68,
+      "end": 69
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-27",
+      "order": 27,
+      "kind": "word",
+      "value": "молодого",
+      "start": 69,
+      "end": 77
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-28",
+      "order": 28,
+      "kind": "space",
+      "value": " ",
+      "start": 77,
+      "end": 78
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-29",
+      "order": 29,
+      "kind": "word",
+      "value": "орла",
+      "start": 78,
+      "end": 82
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-30",
+      "order": 30,
+      "kind": "space",
+      "value": " ",
+      "start": 82,
+      "end": 83
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-31",
+      "order": 31,
+      "kind": "word",
+      "value": "и",
+      "start": 83,
+      "end": 84
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-32",
+      "order": 32,
+      "kind": "space",
+      "value": " ",
+      "start": 84,
+      "end": 85
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-33",
+      "order": 33,
+      "kind": "word",
+      "value": "хотел",
+      "start": 85,
+      "end": 90
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-34",
+      "order": 34,
+      "kind": "space",
+      "value": " ",
+      "start": 90,
+      "end": 91
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-35",
+      "order": 35,
+      "kind": "word",
+      "value": "выстрелить",
+      "start": 91,
+      "end": 101
+    },
+    {
+      "token_id": "display-text-1f8ad3fdf0ba29f15960fe4244898340-token-36",
+      "order": 36,
+      "kind": "punctuation",
+      "value": ".",
+      "start": 101,
+      "end": 102
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "type": "paragraph",
+      "paragraphId": "display-text-1f8ad3fdf0ba29f15960fe4244898340-paragraph-1",
+      "start": 0,
+      "end": 102,
+      "lines": [
+        "Жили царь с царицей. Любил царь охотиться. Однажды увидел он на дубу молодого орла и хотел выстрелить."
+      ],
+      "text": "Жили царь с царицей. Любил царь охотиться. Однажды увидел он на дубу молодого орла и хотел выстрелить."
+    }
+  ],
+  "plainText": "Жили царь с царицей. Любил царь охотиться. Однажды увидел он на дубу молодого орла и хотел выстрелить.",
+  "plainTextSha256": "31086223ae211837f7c615147aec2896df4350e8b0d28fa5573ac6800de60728",
+  "wordCount": 17,
+  "characterCount": 102,
+  "sha256": "3416d89249a83957bc48b21a71c2e0ef357ea58960614759b1d7d36cfcce5331"
+}
